@@ -239,3 +239,6 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-11-28 08:10,441201955,facebook,~61,,58,0,,,FB reel: raw 58/0/0 (27 Nov 57)
 2026-11-28 08:10,443887098,linkedin,~13,,7,1,,,LinkedIn 7 impressions / 1 / 1 (first row)
 2026-11-28 08:10,-,instagram_followers,,,,,,,"IGEV 26 Nov 43,749 (raw +1/-11; 25 Nov 43,732). YouTube: vepudu 123 unchanged, no sheep fry row yet; Pinterest not connected"
+2026-11-29 08:10,443887098,youtube,~37,,96,0,,,"YouTube Short (sheep fry sizzle) 96 views / 0 / 1 (first row; vepudu 123 at ~46 h)"
+2026-11-29 08:10,442606401,youtube,~61,,75,0,,,"YouTube Short (black sesame) 75 views / 0 / 1 (first row)"
+2026-11-29 08:10,-,instagram_followers,,,,,,,"IGEV 27 Nov 43,726 (raw +2/-24; 26 Nov 43,749). No IG/FB/LinkedIn post rows returned this call; Pinterest not connected"
