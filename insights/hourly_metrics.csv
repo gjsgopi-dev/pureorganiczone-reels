@@ -271,3 +271,5 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-02 08:10,447125077,linkedin,~37,,18,,,,LinkedIn 18 (was 16)
 2026-12-02 08:10,446048595,instagram,~71,587,637,1,1,0,Sun 29 longevity mutton IG 587 / 637 at ~71 h (581 at ~47 h)
 2026-12-02 08:10,-,instagram_followers,,,,,,,"IGEV 30 Nov 43,673 (raw +2/-15; 29 Nov 43,683). YouTube: no view numbers returned this call; Pinterest not connected"
+2026-12-02 17:10,447125077,youtube,~46,,51,,,,Mon 30 goat pepper fry first YouTube row: first value 51 (likes 1); field order of the returned row not labelled
+2026-12-02 17:10,446048595,youtube,~80,,25,,,,"Sun 29 longevity mutton YouTube first value 25 (11 AM 1 Dec note had 31 views; field order not labelled, may be a different metric). IG/FB/LinkedIn/IGEV identical to 08:10/11:10"
