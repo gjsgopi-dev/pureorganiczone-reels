@@ -273,3 +273,4 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-02 08:10,-,instagram_followers,,,,,,,"IGEV 30 Nov 43,673 (raw +2/-15; 29 Nov 43,683). YouTube: no view numbers returned this call; Pinterest not connected"
 2026-12-02 17:10,447125077,youtube,~46,,51,,,,Mon 30 goat pepper fry first YouTube row: first value 51 (likes 1); field order of the returned row not labelled
 2026-12-02 17:10,446048595,youtube,~80,,25,,,,"Sun 29 longevity mutton YouTube first value 25 (11 AM 1 Dec note had 31 views; field order not labelled, may be a different metric). IG/FB/LinkedIn/IGEV identical to 08:10/11:10"
+2026-12-03 08:10,-,instagram_followers,,,,,,,"IGEV 1 Dec 43,664 (raw +1/-12; 30 Nov 43,673). Only other row returned: Mon 30 pepper fry YouTube 51 (unchanged). Still no IG/FB/LinkedIn rows for the eggs (24 h+) or fruit plate; Pinterest not connected"
