@@ -276,3 +276,5 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-03 08:10,-,instagram_followers,,,,,,,"IGEV 1 Dec 43,664 (raw +1/-12; 30 Nov 43,673). Only other row returned: Mon 30 pepper fry YouTube 51 (unchanged). Still no IG/FB/LinkedIn rows for the eggs (24 h+) or fruit plate; Pinterest not connected"
 2026-12-04 08:10,448789094,unlabelled,~61,,25,,,,"Tue 1 eggs: only post row returned (values 25.0 / 0.0 / 1.0 / 0.0, network and fields not labelled; likely YouTube views 25). No IG/FB/LinkedIn rows for eggs, fruit plate or ragi; Pinterest not connected"
 2026-12-04 08:10,-,instagram_followers,,,,,,,"IGEV 2 Dec 43,618 (raw +3/-19; 1 Dec 43,664)"
+2026-12-04 17:10,450407921,linkedin,~46,,5,2,,,LinkedIn fruit plate 5 impressions / 2 (first row)
+2026-12-04 17:10,451951097,linkedin,~22,,6,,,,"LinkedIn ragi java 6 impressions (first row). Eggs LinkedIn 9/3 and IG eggs 25 / IGEV 2 Dec 43,618 unchanged; still no IG/FB rows for eggs, fruit plate or ragi; Pinterest not connected"
