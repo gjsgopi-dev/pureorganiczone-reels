@@ -247,3 +247,5 @@ date,chat_id,channel,type,product,summary,outcome
 2026-12-04,-,web,own_reviews,-,8 PM: no new public reviews (web search shows only our own pages),no alert
 2026-12-05,2367598,Instagram,spam/other,-,"shared an unrelated trending Reel, no product question","no follow-up (not a buyer); no needs_operator; 582 replies left (standard plan, not low)"
 2026-12-05,-,web,own_reviews,-,11 AM: no new public reviews (web shows only our own pages),no alert
+2026-12-05,-,all,none,-,8 PM: no chats since 17:00,"no follow-ups; no needs_operator; 582 replies left (standard plan, not low)"
+2026-12-05,-,web,own_reviews,-,8 PM: no new public reviews (web shows only our own pages),no alert
