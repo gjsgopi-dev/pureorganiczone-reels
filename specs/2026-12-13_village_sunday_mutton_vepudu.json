@@ -1,0 +1,72 @@
+{
+ "note": "Written by Growth Watch 6 Dec 20:10 (no spec existed for Sun 13 Dec; the 17:10 note asked for one). Evidence: Sun 6 09:00 mutton pulusu (village_story, goat with bone line 1) was the best goat Sunday in weeks: 08:42 -> 16:52 goat with bone +5, boneless +1, sheep with bone +1, village CC +2 (vs goat with bone +1 the same window Sun 29), while the Sat 5 19:00 biryani got 0 after posting. So Sun 13 repeats what worked: 09:00 slot, village_story, goat curry cut WITH BONE ₹549 line 1, 'never frozen, cut fresh every day', Telugu 'ila cheyandi' line 1 (30 Nov KEPT rule), Shevades ₹51 add-on, boneless + sheep caption lines; new dish = Telangana mutton vepudu (dry fry with bone, a dish-first search phrase not used since the 30 Nov goat pepper fry; Sat 12 is a cooker curry, so no dish repeat). Village CC sold +2 on Sun 6 with only Sonali in the first comment, so first comment now carries 'Village ₹689 · Sonali ₹549, never frozen' (chicken stays out of the caption: chicken caption lines in mutton Reels sold 0 on 28-29 Nov). Paya/head 'order Sunday for Monday' and keema in the first comment. Nutrition only USDA (insights/nutrition_facts.csv, same card as Sun 6). Pages checked 6 Dec 20:10, all 200 with Add to cart: with bone ₹549, boneless ₹649, sheep with bone ₹540, keema ₹649, paya ₹448, head ₹450, Shevades ₹51, village CC ₹689, Sonali ₹549. Reuses assets/goat_farm_ai.mp4 as pitch_clip. The daily task runs the viral check and may refine prompts/voiceover; claims stay as written. Caption must stay <= 2,100.",
+ "format": "story",
+ "date": "2026-12-13",
+ "post_time": "09:00",
+ "ig_type": "REEL",
+ "reel_format": "village_story",
+ "title": "Mutton vepudu recipe Telugu style: Telangana mutton fry with bone, Hyderabad, never frozen",
+ "product_url": "https://pureorganiczone.com/product/goat-meat-with-bonewithout-bone-1kg-Seppf1",
+ "addon_url": "https://pureorganiczone.com/product/chickenmutton-masala-qxhy5W",
+ "story_clips": [
+  {
+   "heygen_prompt": "Photorealistic documentary-style vertical shot, shot on a 35 mm lens, Sunday late morning in a rural Telangana village courtyard: extreme close-up of a black iron kadai on a wood-fire chulha with dark-roasted bone-in goat mutton fry (mutton vepudu) glistening with curry leaves and crushed pepper; an Indian woman's hand in a cotton saree sleeve tosses it with a flat iron ladle, a bone-in piece lifted toward camera, steam and a little smoke rising. Hands only, no face. Warm natural daylight, slight handheld camera, shallow depth of field. No text, no logos, no plastic-looking skin, no extra fingers.",
+   "en": "Sunday mutton vepudu, with bone",
+   "te": "ఆదివారం మటన్ వేపుడు ఇలా చేయండి",
+   "start": 3.0
+  },
+  {
+   "heygen_prompt": "Photorealistic documentary-style vertical shot, shot on a 35 mm lens, morning in a rural Telangana village kitchen: an Indian woman's hands add sliced onions, green chillies, curry leaves and a spoon of red masala to pressure-cooked bone-in goat pieces in an iron kadai on a low flame, stirring slowly until the pieces turn dark and dry. Hands only, no face. Warm window light, slow push-in, shallow depth of field. No text, no logos, no plastic-looking skin, no extra fingers.",
+   "en": "Cook soft, then roast dry",
+   "te": "ఉడికించి, తర్వాత వేయించండి",
+   "start": 0.0
+  },
+  {
+   "heygen_prompt": "Photorealistic documentary-style vertical shot, shot on a 35 mm lens, Sunday lunchtime in a rural Telangana village courtyard with a tiled roof: an Indian grandmother in a faded cotton saree serves dark mutton vepudu with bone next to hot rice and rasam on steel plates for a family sitting on a palm mat; close-up of the fry on the rice. Medium shot, faces not in close-up, nobody chewing or talking to camera, the food in sharp focus. Warm natural daylight, slow pan, shallow depth of field. No text, no logos, no plastic-looking skin, no extra fingers.",
+   "en": "Rice, rasam, vepudu",
+   "te": "అన్నం, చారు, వేపుడు",
+   "start": 0.0,
+   "nutrition_card": {
+    "title": "Per 100 g goat meat (raw)",
+    "rows": [
+     [
+      "Protein",
+      "20.6 g",
+      "helps build and keep muscle"
+     ],
+     [
+      "Iron",
+      "2.8 mg",
+      "part of haemoglobin, carries oxygen"
+     ],
+     [
+      "Vitamin B12",
+      "1.1 µg",
+      "helps form red blood cells"
+     ],
+     [
+      "Fat",
+      "2.3 g",
+      "a lean red meat"
+     ]
+    ],
+    "note": "Source: USDA FoodData Central"
+   }
+  }
+ ],
+ "pitch_clip": {
+  "file": "assets/goat_farm_ai.mp4",
+  "duration": 5,
+  "until_word": "Hyderabad",
+  "en": "From our own goat farms",
+  "te": "మా సొంత మేకల ఫారాల నుండి",
+  "until_word_te": "హైదరాబాద్‌లో"
+ },
+ "end_clip": "https://raw.githubusercontent.com/gjsgopi-dev/pureorganiczone-reels/main/assets/end_goat_female.mp4",
+ "voice_id": "080227efd3874821a1328e1b5ff1620f",
+ "voiceover": "Sunday mutton vepudu, with bone, roasted dark in an iron kadai.\n\n[pause]\n\nIn Telangana villages, Ammamma cooked the goat soft first, then roasted it slowly with onions, chillies and curry leaves.\n\n[pause]\n\nServed with hot rice and rasam for the whole family. Goat meat gives about 21 grams of protein per 100 grams.\n\n[pause]\n\nToday, Pure Organic Zone brings goat meat from our own goat farms to your home in Hyderabad in 60 to 90 minutes, never frozen, cut fresh every day. Order on our website, or download the Pure Organic Zone app for better prices, and subscribe daily, weekly or monthly.",
+ "caption": "Goat curry cut ₹549 in Hyderabad, never frozen: Sunday mutton vepudu with bone, the village way 🐐🔥 ఆదివారం మటన్ వేపుడు ఇలా చేయండి\n\n💬 Sunday vepudu: with hot rice and rasam, or straight from the kadai? 👇\n\nIn Telangana villages, Ammamma cooked the goat soft first, then roasted it dark in an iron kadai with onions, chillies and curry leaves.\n\nGoat meat from our own goat farms, at your door in Hyderabad in 60–90 minutes. Never frozen, cut fresh every day.\n📊 Per 100 g raw goat meat: protein 20.6 g, iron 2.8 mg, vitamin B12 1.1 µg (USDA)\n👉 Goat curry cut with bone ₹549\n🛒 https://pureorganiczone.com/product/goat-meat-with-bonewithout-bone-1kg-Seppf1?utm_source=instagram&utm_medium=reel&utm_campaign=village_sunday_mutton_vepudu (link in bio on Instagram)\n🥩 Prefer no bones? Goat boneless ₹649, never frozen https://pureorganiczone.com/product/goat-meat-boneless-1kg-2Djxva?utm_source=instagram&utm_medium=reel&utm_campaign=village_sunday_mutton_vepudu\n🐑 Big family pot? Sheep meat with bone ₹540, never frozen https://pureorganiczone.com/product/sheep-meat-with-bonewithout-bone-1kg-FF74Q5?utm_source=instagram&utm_medium=reel&utm_campaign=village_sunday_mutton_vepudu\n➕ Goes well with: Chicken/Mutton Masala by Shevades, ₹51 https://pureorganiczone.com/product/chickenmutton-masala-qxhy5W?utm_source=instagram&utm_medium=reel&utm_campaign=village_sunday_mutton_vepudu\n📱 Better prices on the Pure Organic Zone app. Subscribe weekly: fresh goat every Sunday.\n📲 WhatsApp 9704518572: a real person confirms your order.\n📩 DM us MUTTON and we will send you the link instantly\n\nSend this to the one in Kukatpally or Miyapur who makes the Sunday mutton fry 🏡 Save it for Sunday.\n\n#MuttonFry #MuttonVepudu #SundayLunch #Hyderabad #PureOrganicZone",
+ "first_comment": "📍 Mutton shop near me in Hyderabad? 📩 DM us MUTTON and we will send you the link instantly. ✅ Never frozen, cut fresh every day, at your door in 60–90 min for Sunday lunch. 📲 WhatsApp 9704518572: a real person confirms your order. 🍖 Goat curry cut with bone ₹549 https://pureorganiczone.com/product/goat-meat-with-bonewithout-bone-1kg-Seppf1?utm_source=instagram&utm_medium=reel&utm_campaign=village_sunday_mutton_vepudu 🍳 Keema fry on the side? Goat keema ₹649 https://pureorganiczone.com/product/mutton-mince-goat-keema-7PsXvI?utm_source=instagram&utm_medium=reel&utm_campaign=village_sunday_mutton_vepudu 🦴 Order Sunday for Monday (next-day delivery): paya ₹448 https://pureorganiczone.com/product/mutton-trotters-paya-WTISDe?utm_source=instagram&utm_medium=reel&utm_campaign=village_sunday_mutton_vepudu · talakaya (goat head) curry cut ₹450 https://pureorganiczone.com/product/mutton-goat-head-curry-cut-Jy9v7i?utm_source=instagram&utm_medium=reel&utm_campaign=village_sunday_mutton_vepudu 🐓 Natu kodi, never frozen: Village ₹689 https://pureorganiczone.com/product/original-village-grown-naatu-kodi-Zem4y1?utm_source=instagram&utm_medium=reel&utm_campaign=village_sunday_mutton_vepudu · Sonali ₹549 https://pureorganiczone.com/product/sonali-nattu-kodi-live-weight-13kg-lBVAgl?utm_source=instagram&utm_medium=reel&utm_campaign=village_sunday_mutton_vepudu 📱 Better prices on the Pure Organic Zone app: subscribe weekly for fresh goat every Sunday.",
+ "pinterest_text": "Mutton vepudu recipe: Telangana village Sunday mutton fry with bone 🐐🔥\n👉 Goat curry cut ₹549 · boneless ₹649, Hyderabad in 60–90 min, never frozen, cut fresh every day\n🛒 https://pureorganiczone.com/product/goat-meat-with-bonewithout-bone-1kg-Seppf1?utm_source=pinterest&utm_medium=pin&utm_campaign=village_sunday_mutton_vepudu\n📱 Website or the Pure Organic Zone app\n#MuttonFry #SundayLunch #Hyderabad #PureOrganicZone",
+ "viral_ref": "To be filled by the daily task on 13 Dec (viral check). Growth Watch basis: Sun 6 pulusu structure (payoff-first ladle shot + Telugu 'ila cheyandi' hook + send line) repeated with a new dish."
+}
