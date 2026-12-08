@@ -287,3 +287,7 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-07 08:10,-,instagram_followers,,,,,,,"IGEV 5 Dec 43,614 (raw +4/-19; 4 Dec 43,623). Still no IG/FB/YouTube/LinkedIn post rows returned for 4-7 Dec (iguru, biryani, pulusu); Pinterest not connected"
 2026-12-07 11:10,456013452,unlabelled (likely LinkedIn),~26,,7,,,,Pulusu first row by post time 6 Dec 09:00: 7/1/1 (fields not labelled; likely LinkedIn impressions/clicks/reactions). Still no IG/FB/YouTube rows for 4-7 Dec
 2026-12-07 11:10,455010483/453531041,unlabelled (likely LinkedIn),,,,,,,"Biryani 12/4/1 (was 8/3/1), iguru 7/2/1 (was 5/2/1). IGEV 5 Dec 43,614 unchanged; Pinterest not connected"
+2026-12-08 08:10,456013452,youtube,~47,,490,,,,"Pulusu YouTube Short (title-labelled row): 490 views at ~47 h, our best Short in weeks"
+2026-12-08 08:10,455010483,youtube,~61,,121,,,,Biryani YouTube Short 121 views
+2026-12-08 08:10,457133610/456013452/455010483,unlabelled (likely LinkedIn),,,,,,,Marag 6; pulusu 8/2 (was 7/1/1); biryani 13/4 (was 12/4/1); still no IG/FB rows for 4-8 Dec
+2026-12-08 08:10,-,instagram_followers,,,,,,,"IGEV 6 Dec 43,592 (raw +1/-14; 5 Dec 43,614)"
