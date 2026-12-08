@@ -147,7 +147,7 @@ Order lines on pureorganiczone.com so far: 7,575. Hyderabad fresh food is 6,729 
 | 252 | +1 | Coriander - Organic | ₹45 | /product/coriander-fuhkD4 |
 | 221 | +1 | Orange Carrot - Organic | ₹45 | /product/organic-orange-carrot-dWvwoG |
 | 214 | 0 | Bottle Gourd - Organic | ₹60 | /product/bottle-gourd-uqvhsv |
-| 209 | 0 | Tomato - Organic | ₹44 | /product/tomato-T2QkyT |
+| 210 | +1 | Tomato - Organic | ₹42 | /product/tomato-T2QkyT |
 | 200 | 0 | Ladies Finger - Organic | ₹46 | /product/ladies-finger-wNGjQs |
 | 170 | 0 | Original Country Eggs | ₹120 | /product/original-country-eggs-MAPJsd |
 | 159 | +2 | Fruits - Organic Yellow Banana | ₹39 | /product/yellow-banana-TWYx24 |
