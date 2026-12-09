@@ -293,3 +293,5 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-08 08:10,-,instagram_followers,,,,,,,"IGEV 6 Dec 43,592 (raw +1/-14; 5 Dec 43,614)"
 2026-12-09 08:10,458777696/457133610/456013452,unlabelled (likely LinkedIn),,,,,,,Paramannam first row 5/1/1 (~13 h); marag 8/1/1 (was 6); pulusu 8/2/1 unchanged; pulusu YouTube row returned title only (no views field this pull); still no IG/FB rows 4-9 Dec; Pinterest not connected
 2026-12-09 08:10,-,instagram_followers,,,,,,,"IGEV 7 Dec 43,595 (raw +1/-7; 6 Dec 43,592)"
+2026-12-09 20:10,457133610,youtube,49,,80,,,,"Marag Short 'Mutton marag recipe in pressure cooker: ...' 80 views, 1 like, 1 comment (YTVP fields); dish-first Shorts were 96-123"
+2026-12-09 20:10,456013452,youtube,~84,,508,,,,"Pulusu Short 508 views (was 490), 3 likes, 2 comments; LinkedIn-like rows unchanged (paramannam 5/1/1, marag 8/1/1, pulusu 8/2/1); still no IG/FB rows 4-9 Dec; IGEV 7 Dec 43,595 unchanged; charu 460262661 not yet in metrics"

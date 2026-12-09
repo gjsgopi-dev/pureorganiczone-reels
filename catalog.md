@@ -108,14 +108,14 @@ Delivery: all over India for packaged goods. Fresh fruits, vegetables and meat a
 | French Beans – Organic | ₹75 | ₹100 |
 | Original Country Eggs | ₹120 | ₹130 |
 | Chicken (Village Country Chicken) | ₹689 | ₹900 |
-| Mutton (Goat Meat With Bone) | ₹349 | ₹400 |
-| Mutton (Goat Meat Boneless) | ₹449 | ₹500 |
-| Mutton Keema / Mince (Goat) | ₹649 | ₹700 |
-| Mutton (Sheep Meat With Bone) | ₹349 | ₹400 |
-| Mutton (Sheep Meat Boneless) | ₹449 | ₹500 |
+| Mutton (Goat Meat With Bone) | ₹299 | ₹400 |
+| Mutton (Goat Meat Boneless) | ₹399 | ₹500 |
+| Mutton Keema / Mince (Goat) | ₹399 | ₹500 |
+| Mutton (Sheep Meat With Bone) | ₹299 | ₹400 |
+| Mutton (Sheep Meat Boneless) | ₹399 | ₹500 |
 | Chicken (Sonali Country Chicken, live weight) | ₹549 | ₹600 |
 
-Meat prices on the site went up on 13 Nov 2026 (seen between 08:42 and 17:08 IST): goat with bone 495->549, goat boneless 589->649, keema 599->649, sheep with bone 497->540, sheep boneless 575->639. Prices dropped on 8 Dec 2026 (seen between 08:41 and 16:52 IST): goat with bone 549->349, goat boneless 649->449, sheep with bone 540->349, sheep boneless 639->449 (MRP 400/500); keema stays 649. The pack size behind the new price is not confirmed, so captions say "from ₹349" / "from ₹449" and never claim a price cut. Always re-check the product page price before using a ₹ figure.
+Meat prices on the site went up on 13 Nov 2026 (seen between 08:42 and 17:08 IST): goat with bone 495->549, goat boneless 589->649, keema 599->649, sheep with bone 497->540, sheep boneless 575->639. Prices dropped on 8 Dec 2026 (seen between 08:41 and 16:52 IST): goat with bone 549->349, goat boneless 649->449, sheep with bone 540->349, sheep boneless 639->449 (MRP 400/500); keema stays 649. The pack size behind the new price is not confirmed, so captions say "from ₹349" / "from ₹449" and never claim a price cut. Always re-check the product page price before using a ₹ figure. Dropped again on 9 Dec 2026 (seen between 17:07 and 20:08 IST): goat and sheep with bone 349->299, goat and sheep boneless 449->399, keema 649->399 (MRP 500); write "from ₹299" / "from ₹399", keema "₹399".
 | Mutton Trotters / Paya (next-day delivery) | ₹448 | ₹519 |
 | Mutton Goat Head Curry Cut (next-day delivery) | ₹450 | ₹550 |
 
