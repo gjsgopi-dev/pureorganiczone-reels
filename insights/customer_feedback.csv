@@ -276,3 +276,4 @@ date,chat_id,channel,type,product,summary,outcome
 2026-12-10,-,Instagram,spam,-,8 AM: 1 Instagram chat (9 Dec 20:08 IST) sharing an unrelated meme post; assistant asked buy/sell; no reply,"no follow-up; no needs_operator; 575 replies left (standard plan, renews 13 Dec, not low)"
 2026-12-10,-,all,none,-,11 AM: no chats since 08:00 (MyChatBot list_chats since 08:00 IST empty),"no follow-ups; no needs_operator; 575 replies left (standard plan, renews 13 Dec, not low)"
 2026-12-10,-,web,own_reviews,-,11 AM: no new public reviews (Trustpilot 0; web shows only our own pages),no alert
+2026-12-10,-,Instagram,spam,-,5 PM: 1 Instagram chat (14:45 IST) sharing an unrelated emoji post; assistant asked buy/sell; no reply,"no follow-up; no needs_operator; 574 replies left (standard plan, renews 13 Dec, not low)"
