@@ -281,3 +281,4 @@ date,chat_id,channel,type,product,summary,outcome
 2026-12-10,-,web,own_reviews,-,8 PM: no new public reviews (Trustpilot 0; web shows only our own pages; no app-store reviews found); site review counts unchanged 17:07 -> 20:08,no alert
 2026-12-11,1298170,Instagram,spam,-,11 AM: repeat sender shared an unrelated Hindi post; assistant asked buy/sell,"no follow-up; no needs_operator; 573 replies left (standard plan, renews 13 Dec, not low)"
 2026-12-11,-,web,own_reviews,-,11 AM: no new public reviews (Trustpilot 0; search shows only our own pages),no alert
+2026-12-11,-,all,none,-,"5 PM: no chats active since 11:00 IST; 573 replies left (renews 13 Dec, not low)","no follow-ups, no needs_operator"
