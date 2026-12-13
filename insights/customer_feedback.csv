@@ -293,3 +293,5 @@ date,chat_id,channel,type,product,summary,outcome
 2026-12-13,-,all,none,-,"8 AM: no chats active since 20:00 IST 12 Dec; 572 replies left (standard plan, renewal date 13 Dec 11:27 IST, not low)","no follow-ups, no needs_operator"
 2026-12-13,-,all,none,-,"11 AM: no chats active since 08:00 IST; 572 replies left (standard plan, renewal 13 Dec 11:27 IST, not low)","no follow-ups, no needs_operator"
 2026-12-13,-,web,own_reviews,-,"11 AM: no new public reviews (search shows only our own pages; no app-store, Google or Trustpilot review results)",no alert
+2026-12-13,2597826,Instagram,interested / needs_operator,meat (unspecified),Asked whether the meat is halal; assistant handed over to operator,"needs_operator: owner alerted; no follow-up sent (halal not confirmed in PLAYBOOK, never claim it)"
+2026-12-13,-,web,own_reviews,-,"8 PM: no new public reviews (Trustpilot 0; search shows only our own pages, no app-store or Google review results)",no alert
