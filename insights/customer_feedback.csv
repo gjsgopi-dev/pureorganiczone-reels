@@ -298,3 +298,4 @@ date,chat_id,channel,type,product,summary,outcome
 2026-12-14,-,all,none,-,"8 AM: no chats active since 20:00 IST 13 Dec; 571 replies left; get_subscription_info now shows NO plan name and NO end date (was 'standard', ending 13 Dec)","no follow-ups, no needs_operator; owner told to check the MyChatBot plan renewal"
 2026-12-14,-,all,none,-,"11 AM: no chats active since 08:00 IST; 571 replies left (plan name and end date still blank, low=false)","no follow-ups, no needs_operator"
 2026-12-14,-,web,own_reviews,-,"11 AM: no new public reviews (Trustpilot 0; search shows only our own pages, no app-store or Google review results)",no alert
+2026-12-14,-,all,none,-,"5 PM: no chats active since 11:00 IST; 571 replies left (plan name and end date still blank, low=false)","no follow-ups, no needs_operator"
