@@ -303,3 +303,5 @@ date,chat_id,channel,type,product,summary,outcome
 2026-12-14,-,web,own_reviews,-,8 PM: no new public reviews (Trustpilot 0; search shows only our own pages),no alert
 2026-12-15,-,all,none,-,"8 AM: no new chats since 13 Dec; 571 replies left (plan name/end date blank, low=false)",no follow-ups sent
 2026-12-15,2597826,instagram,needs_operator,meat (halal question),Still no human reply in chat ~37 h after the question (13 Dec 18:40 IST),"owner reminded; no follow-up sent (halal unconfirmed, over 24 h)"
+2026-12-15,-,all,none,-,"11 AM: no chats active since 8 AM; 571 replies left (plan name/end date still blank, low=false); 13 Dec halal question still waiting for a human",no follow-ups; owner already reminded at 8 AM
+2026-12-15,-,web,own_reviews,-,"11 AM: Trustpilot page shows 1 review, 5 stars (Nov 2026), theme very good quality; corrects earlier Trustpilot 0 notes. App: no ratings on AppGoblin, about 1.1K installs; Google Play page could not be opened; no Google store reviews found",no 1-2 star reviews seen; no alert
