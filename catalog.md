@@ -167,7 +167,7 @@ Vendors are the brands that sell on our marketplace. Use the brand name exactly 
 |---|---|---|---|
 | Milletio The Global Grain | 125 | +3 | Choco Berry Crunch (35, +1, ₹61.75), Nutty Choco Delight (21, +1, ₹61.75), Sesame Date Fusion (20, ₹61.75) |
 | Auranectra Wellness | 76 | +1 | Nutritional Shake Mix - Butter Scotch (14, ₹1,615), Git 14 Drops (7, ₹679.32), Ortho Soul Nutrient Powder With Akba (5, ₹2,903.60) |
-| Divyams Natural Products | 75 | +0 | Raw Rice Seeraga samba/ Jeera Rice (13, ₹103.50), Jasmine Rice /Thooyamalli rice (11, ₹72), Oil - Niger Oil (10, ₹297) |
+| Divyams Natural Products | 75 | +0 | Raw Rice Seeraga samba/ Jeera Rice (13, ₹117), Jasmine Rice /Thooyamalli rice (11, ₹85.50), Oil - Niger Oil (10, ₹297) |
 | GreeNE Origins | 70 | +0 | Meghalaya Black Pepper Corn (17, ₹138.61), Assam Green Tea loose leaves- for Immunity Boosting/Weight Loss (15, ₹129.37), Ing Makhir Organic Ginger Powder (14, ₹137.68) |
 | Yashoda Organics | 47 | +0 | Crystal Salt (Sea Salt) (13, ₹36), Oil - Cold Pressed Mustard Oil (11, ₹90), Oil - Cold Pressed Sesame Oil (9, ₹108) |
 | Best Offer Deals | 47 | +0 | Combo - Nutri Seeds - Power of 4 Super Seeds (12, ₹490), Combo - Festival of Flavors (9, ₹1,599), Combo - A2 Bilona Cow Ghee (6, ₹999) |
