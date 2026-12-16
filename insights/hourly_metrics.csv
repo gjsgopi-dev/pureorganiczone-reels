@@ -328,3 +328,6 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-16 08:10,464796365,instagram,~95,178,188,1,1,0,Curry was 174; FB 58; YouTube reads 45 again (23 on 15 Dec 17:10)
 2026-12-16 08:10,463363784,instagram,~109,1196,1382,1,5,3,"Pick-your-cut was 1,180 / 4 saves; FB 85; YouTube 406 unchanged"
 2026-12-16 08:10,-,instagram_followers,,,,,,,"IGEV 14 Dec 43,503 (raw +1/-15; 13 Dec 43,519); Pinterest no rows (not connected)"
+2026-12-16 20:10,467034942,youtube,~49,,106,1,,0,First YouTube row for the keema Short; IG 225 and FB 67 unchanged; LinkedIn 8
+2026-12-16 20:10,465848961,youtube,~83,,27,0,,0,"Vepudu Short reads 27 (was 104 at 08:10; unexplained drop, Metricool YouTube counts move both ways, so treat small Shorts differences as noise)"
+2026-12-16 20:10,468831435,linkedin,~25,8,1,1,,,First makhana LinkedIn row; IG 62 and FB 55 unchanged; no YouTube row
