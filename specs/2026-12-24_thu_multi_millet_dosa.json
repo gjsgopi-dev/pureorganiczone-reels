@@ -1,0 +1,44 @@
+{
+ "note": "Written by Growth Watch 17 Dec 17:45 (Thu 24 Dec had no spec). Thu = pan-India; 14 Dec Learnings Change 3: dish-first recipe led by a vendor that sold unprompted. Milletio is the marketplace's top outside vendor (125 lifetime order lines) and sold 3 lines on Sat 12 with no Reel, but those were snack bars, not this mix, so the evidence is for the vendor only. Lead = Multi Millet Instant Dosa Mix (10 lifetime orders), chosen over the bars because it makes a dish and because Choco Berry Crunch sold 0 as an add-on under the Tue 15 makhana Reel (~46 h read). Also weighed and not chosen: TummyFriendly ragi java (3 Dec Reel had 1,216 IG reach but 0 orders, and the footage would be the same). Milletio has not led a Reel in log.csv, so the 14-day rule is clear. Facts used from the product page (read 17 Dec): ingredients, 'no soaking, grinding or fermenting', label numbers per 100 g, 'Fast Delivery all across the country'. NOT used: digestion, energy, low glycemic index, gluten-free, health lines. Christmas Eve: no festival or religious wording. Pages 200 on 17 Dec ~17:30 at these prices, shops open; retry a 500, and check no linked page says 'This shop is temporary closed or on vacation'. The daily task runs the viral check and may refine prompts and voiceover; claims stay as written. Caption must stay <= 2,100.",
+ "format": "story",
+ "reel_format": "recipe",
+ "date": "2026-12-24",
+ "post_time": "19:00",
+ "ig_type": "REEL",
+ "title": "Millet dosa recipe in 10 minutes: instant multi millet dosa mix online, no soaking or grinding",
+ "product_url": "https://pureorganiczone.com/product/multi-millet-instant-dosa-mix-iqaC3U",
+ "addon_url": "https://pureorganiczone.com/product/idly-karam-podi-rfabal",
+ "story_clips": [
+  {
+   "heygen_prompt": "Photorealistic food close-up, vertical shot, 35 mm lens, a simple clean Telugu home kitchen: a woman's hand lifts the edge of a crisp brown millet dosa off a black iron tawa and folds it, a steel plate with coconut chutney and red karam podi beside it. Natural window light, steam. Face not in frame. No text, no logos, no labels, no packets, no plastic-looking skin, no extra fingers.",
+   "en": "Millet dosa in 10 minutes",
+   "te": "మిల్లెట్ దోశ ఇలా చేయండి",
+   "start": 0.0
+  },
+  {
+   "heygen_prompt": "Photorealistic top-down vertical shot, 35 mm lens: a woman's hand tips a spoon of light-brown millet flour mix into water in a steel bowl and whisks it into a smooth batter. Natural light. No text, no logos, no labels, no extra fingers.",
+   "en": "Mix + water, no soaking",
+   "te": "పిండి + నీళ్లు, నానబెట్టక్కర్లేదు",
+   "start": 0.0
+  }
+ ],
+ "reuse_clips": {
+  "why": "23 HeyGen credits left on 17 Dec (reset 30 Dec); one new 8 s clip costs 41-53. All 94 clips in the account were looked through on 17 Dec and none shows a dosa, so scene 1 needs stills; scene 2 exists as a raw clip.",
+  "clips": [
+   {
+    "heygen_video_id": "f2beaadc07cf4d458e7dd88fdd9044b7",
+    "shows": "top-down: hand spoons light-brown millet flour into water in a steel bowl and whisks it into a brown batter. Use 0-2.9 s ONLY: after 3 s it becomes ragi porridge with banana (3 Dec Reel)"
+   }
+  ],
+  "stills": "2 new stills (2 credits each, 4 in all) moved with tools/kenburns.py: (1) a hand folding a crisp brown millet dosa on a black iron tawa, (2) the folded dosa on a steel plate with coconut chutney and red podi. Open on still 1 with a fast push-in. Clean, tidy kitchen. Check credits first: if fewer than 4 are left, tell the owner and use the fallback in the playbook."
+ },
+ "end_clip": "https://resource2.heygen.ai/video/1c1b805c3a7d44cfabe28ec83637cc10/original.mp4",
+ "voice_id": "080227efd3874821a1328e1b5ff1620f",
+ "voiceover_lang": "en",
+ "voiceover": "Crisp millet dosa, ready in ten minutes. [pause] Ragi, jowar and bajra mix, just add water. No soaking, no grinding. Pour, spread, and fold it hot. [pause] Pure Organic Zone brings this dosa mix from Milletio, delivered all over India. Order on our website, or download the Pure Organic Zone app on the App Store or Google Play for better prices, and subscribe monthly.",
+ "caption": "Millet dosa in 10 minutes: Multi Millet Dosa Mix ₹113.05, delivered all over India 🥞 మిల్లెట్ దోశ ఇలా చేయండి\n💬 Millet dosa: with coconut chutney or with karam podi? 👇\n\nNo soaking, no grinding, no overnight batter. Ragi, jowar and bajra in one mix.\n\n🥄 Recipe · Save this recipe 👇\n🛒 You need: 1 cup dosa mix · water · 1 tbsp curd (optional) · 1 small onion and 1 green chilli, chopped · oil or ghee\n1. Add water to the mix little by little, whisk till smooth and pourable\n2. Stir in the curd, onion and chilli\n3. Heat an iron or nonstick tawa, pour one ladle, spread it round\n4. A few drops of oil at the edge; cook till the edges lift\n5. Fold and eat hot\n\n🌾 On the page: ragi, jowar, bajra, rice flour, urad dal, fenugreek seeds, natural seasoning.\n📊 Per 100 g mix: protein 11 g, fibre 7 g (product label)\n\n👉 Multi Millet Instant Dosa Mix by Milletio, 200 g ₹113.05\n🛒 https://pureorganiczone.com/product/multi-millet-instant-dosa-mix-iqaC3U?utm_source=instagram&utm_medium=reel&utm_campaign=thu_multi_millet_dosa (link in bio on Instagram)\n🥬 Same maker, green dosa: Millet Spinach Dosa Mix ₹113.05 https://pureorganiczone.com/product/millet-spinach-instant-dosa-mix-ZC3k05?utm_source=instagram&utm_medium=reel&utm_campaign=thu_multi_millet_dosa\n🌶️ Make it podi dosa: Idly Karam Podi by ANIKA ₹60 https://pureorganiczone.com/product/idly-karam-podi-rfabal?utm_source=instagram&utm_medium=reel&utm_campaign=thu_multi_millet_dosa\n🐐 In Hyderabad? Book your weekend mutton: goat with bone from ₹299, never frozen, cut fresh every day https://pureorganiczone.com/product/goat-meat-with-bonewithout-bone-1kg-Seppf1?utm_source=instagram&utm_medium=reel&utm_campaign=thu_multi_millet_dosa\n📱 Better prices on the Pure Organic Zone app (App Store & Google Play). Subscribe daily, weekly or monthly.\n📩 DM us WELLNESS and we will send you the link instantly\n\nSend this to the friend who skips breakfast because batter takes a day 🥞\n\n#MilletDosa #DosaRecipe #MilletRecipes #TeluguRecipes #PureOrganicZone",
+ "first_comment": "📩 DM us WELLNESS and we will send you the link instantly. 🥞 Multi Millet Instant Dosa Mix by Milletio, 200 g ₹113.05, delivered all over India https://pureorganiczone.com/product/multi-millet-instant-dosa-mix-iqaC3U?utm_source=instagram&utm_medium=first_comment&utm_campaign=thu_multi_millet_dosa 🥬 Millet Spinach Dosa Mix ₹113.05 https://pureorganiczone.com/product/millet-spinach-instant-dosa-mix-ZC3k05?utm_source=instagram&utm_medium=first_comment&utm_campaign=thu_multi_millet_dosa 🌶️ Idly Karam Podi by ANIKA ₹60 https://pureorganiczone.com/product/idly-karam-podi-rfabal?utm_source=instagram&utm_medium=first_comment&utm_campaign=thu_multi_millet_dosa 🐓 In Hyderabad? Natu kodi, never frozen: Village country chicken ₹689 https://pureorganiczone.com/product/original-village-grown-naatu-kodi-Zem4y1?utm_source=instagram&utm_medium=first_comment&utm_campaign=thu_multi_millet_dosa · 🐐 goat with bone from ₹299 https://pureorganiczone.com/product/goat-meat-with-bonewithout-bone-1kg-Seppf1?utm_source=instagram&utm_medium=first_comment&utm_campaign=thu_multi_millet_dosa, at your door in 60–90 min 📲 WhatsApp 9704518572: a real person confirms your order. 📱 Better prices on the Pure Organic Zone app.",
+ "pinterest_text": "Millet dosa recipe in 10 minutes 🥞 Dosa mix + water, whisk, one ladle on a hot tawa, fold when the edges lift. No soaking, no grinding.\n👉 Multi Millet Instant Dosa Mix by Milletio, 200 g ₹113.05, delivered all over India\n🛒 https://pureorganiczone.com/product/multi-millet-instant-dosa-mix-iqaC3U?utm_source=pinterest&utm_medium=pin&utm_campaign=thu_multi_millet_dosa\n📱 Website or the Pure Organic Zone app\n#MilletDosa #DosaRecipe #MilletRecipes",
+ "viral_ref": "To be filled by the daily task's viral check on 24 Dec (pattern to keep: the crisp dosa being folded in frame 1 + dish name on screen).",
+ "audience": "Pan-India working people and parents who want a quick millet breakfast, searching 'millet dosa recipe' or 'instant millet dosa mix'; Hyderabad goat buyers (caption line)"
+}

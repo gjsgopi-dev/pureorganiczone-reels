@@ -169,7 +169,7 @@ Vendors are the brands that sell on our marketplace. Use the brand name exactly 
 | Auranectra Wellness | 76 | +1 | Nutritional Shake Mix - Butter Scotch (14, ₹1,615), Git 14 Drops (7, ₹679.32), Ortho Soul Nutrient Powder With Akba (5, ₹2,903.60) |
 | Divyams Natural Products | 75 | +0 | Raw Rice Seeraga samba/ Jeera Rice (13, ₹117), Jasmine Rice /Thooyamalli rice (11, ₹85.50), Oil - Niger Oil (10, ₹297) |
 | GreeNE Origins | 70 | +0 | Meghalaya Black Pepper Corn (17, ₹138.61), Assam Green Tea loose leaves- for Immunity Boosting/Weight Loss (15, ₹129.37), Ing Makhir Organic Ginger Powder (14, ₹137.68) |
-| Yashoda Organics | 47 | +0 | Crystal Salt (Sea Salt) (13, ₹36), Oil - Cold Pressed Mustard Oil (11, ₹90), Oil - Cold Pressed Sesame Oil (9, ₹108) |
+| Yashoda Organics (SHOP CLOSED on the site, seen 17 Dec: do not link) | 47 | +0 | Crystal Salt (Sea Salt) (13, ₹36), Oil - Cold Pressed Mustard Oil (11, ₹90), Oil - Cold Pressed Sesame Oil (9, ₹108) |
 | Best Offer Deals | 47 | +0 | Combo - Nutri Seeds - Power of 4 Super Seeds (12, ₹490), Combo - Festival of Flavors (9, ₹1,599), Combo - A2 Bilona Cow Ghee (6, ₹999) |
 | ANIKA ORGANICS AND NATURALS | 39 | +0 | Kakara Karam Podi (7, ₹60), Putnala Karam Podi (6, ₹60), Munagaku Karam podi (6, ₹65) |
 | SATJEEVAN ORGANIC STORE | 36 | +0 | Organic Dried Anjeer Figs (6, ₹441), Organic Raw Brazilnuts (6, ₹1,161), Organic Raw Akhrot Walnuts (4, ₹441) |
