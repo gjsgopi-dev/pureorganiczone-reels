@@ -331,3 +331,13 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-16 20:10,467034942,youtube,~49,,106,1,,0,First YouTube row for the keema Short; IG 225 and FB 67 unchanged; LinkedIn 8
 2026-12-16 20:10,465848961,youtube,~83,,27,0,,0,"Vepudu Short reads 27 (was 104 at 08:10; unexplained drop, Metricool YouTube counts move both ways, so treat small Shorts differences as noise)"
 2026-12-16 20:10,468831435,linkedin,~25,8,1,1,,,First makhana LinkedIn row; IG 62 and FB 55 unchanged; no YouTube row
+2026-12-17 08:10,470527300,instagram,~13,172,196,1,2,0,First palakura row; at ~13 h makhana read 62 and keema 68
+2026-12-17 08:10,470527300,facebook,~13,,65,0,,,First row; no YouTube or LinkedIn row yet
+2026-12-17 08:10,468831435,instagram,~37,159,177,1,1,0,Was 62 at ~13 h; keema read 225 at ~37 h; LinkedIn 8
+2026-12-17 08:10,468831435,facebook,~37,,85,0,,,Was 55; 1 like; no YouTube row yet
+2026-12-17 08:10,467034942,instagram,~61,235,255,1,2,0,"Was 225; FB 67, YouTube 106 and LinkedIn 8 unchanged"
+2026-12-17 08:10,465848961,instagram,~95,1303,1404,1,0,0,"Was 1,290; FB 50"
+2026-12-17 08:10,465848961,youtube,~95,,131,1,,0,Was 27 at 20:10 and 104 before that: the 27 looks like a Metricool reading error
+2026-12-17 08:10,464796365,youtube,~119,,53,1,,0,Was 45
+2026-12-17 08:10,463363784,youtube,~133,,476,1,,0,Pick-your-cut Short still growing (was 406); 7 likes
+2026-12-17 08:10,-,instagram_followers,,,,,,,"IGEV 15 Dec 43,476 (raw +2/-33; 14 Dec 43,503 +1/-15); Pinterest no rows (not connected)"
