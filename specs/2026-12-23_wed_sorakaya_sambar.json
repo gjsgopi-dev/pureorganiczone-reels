@@ -1,0 +1,48 @@
+{
+ "note": "Written by Growth Watch 17 Dec 11 AM (Wed 23 Dec had no spec). Cadence: midweek = fresh veg basket led by one cheap Telugu dish (14 Dec Learnings Change 2). Palakura (Wed 16) read IG 172 at ~13 h vs makhana 62 and keema 68 at that age: an early lead, not proof; its 48 h order verdict is Fri 18 ~19:00. Why sambar: it is a many-vegetable dish, so the basket items are its own ingredients; it is a different dish from last week's pappu; bottle gourd has 214 lifetime order lines and last led a Reel on 23 Nov (10-day rule clear). No nutrition card: gourd, drumstick, carrot and tomato are not in insights/nutrition_facts.csv. Toor dal, sambar powder, tamarind and hing were not found in the 17 Dec snapshot, so they are named without links. No weather or Christmas line: none is confirmed for 23 Dec. Pages opened 17 Dec ~11:15 at these prices; bottle gourd, French beans and goat each gave one HTTP 500 first, so retry a 500. The daily task runs the viral check and may refine prompts and voiceover; claims stay as written. Caption must stay <= 2,100.",
+ "format": "story",
+ "reel_format": "recipe",
+ "date": "2026-12-23",
+ "post_time": "19:00",
+ "ig_type": "REEL",
+ "title": "Sorakaya sambar recipe Telugu style: bottle gourd sambar in 30 minutes, organic vegetables Hyderabad",
+ "product_url": "https://pureorganiczone.com/product/bottle-gourd-uqvhsv",
+ "addon_url": "https://pureorganiczone.com/product/organic-drumsticks-CXyLVV",
+ "story_clips": [
+  {
+   "heygen_prompt": "Photorealistic food close-up, vertical shot, 35 mm lens, a simple Telugu home kitchen: from the first frame a small iron ladle of sizzling ghee tadka (mustard seeds, dry red chilli, curry leaves) is poured onto a steel pot of steaming orange-yellow sambar with soft pale-green bottle gourd cubes, then a ladle lifts the sambar. No face, no lamp, no text, no logos, no extra fingers.",
+   "en": "Sorakaya sambar in 30 min",
+   "te": "సొరకాయ సాంబార్ ఇలా చేయండి",
+   "start": 3.0
+  },
+  {
+   "heygen_prompt": "Photorealistic top-down vertical shot, 35 mm lens, a home kitchen counter: a woman's hands only peel a fresh light-green bottle gourd, cut it into cubes, and tip the cubes, toor dal, tomato and turmeric into a small steel pressure cooker. Natural window light. No text, no logos, no extra fingers.",
+   "en": "Gourd + toor dal, 3 whistles",
+   "te": "సొరకాయ + కందిపప్పు, 3 విజిల్స్",
+   "start": 0.0
+  }
+ ],
+ "reuse_clips": {
+  "why": "23 HeyGen credits left on 17 Dec 11 AM (reset 30 Dec); one new 8 s clip costs 41-53. Both scenes exist as raw clips (0 credits, frames viewed 17 Dec). They were used in the 23 Nov sorakaya pappu Reel, which opened on the ladle lift, so open this one on the tadka pour.",
+  "clips": [
+   {
+    "heygen_video_id": "0d0b65a3fe534fd88c054646d352299c",
+    "shows": "ladle lifts yellow dal broth with gourd cubes (0-2 s), ghee tadka with red chilli and curry leaf poured in close-up (3-5 s), then a hand with gourd cubes on rice on a banana leaf (6-7 s). Use about 2.9-6.0 s: a lit diya shows before and after that"
+   },
+   {
+    "heygen_video_id": "4e6a19ba645d445284dc4b20cbefea41",
+    "shows": "hands peel and cube the gourd (0-1 s), tip it into a cooker (2 s), dal, tomato and turmeric go in (3-4 s), tadka pan (5-7 s; 6.2-7.95 s was used on 16 Dec, so stop at about 5 s)"
+   }
+  ],
+  "gap_filler": "If the voiceover runs longer than the clips, add one 2-credit still of a bowl of sambar with idli and tools/kenburns.py."
+ },
+ "end_clip": "https://resource2.heygen.ai/video/1c1b805c3a7d44cfabe28ec83637cc10/original.mp4",
+ "voice_id": "080227efd3874821a1328e1b5ff1620f",
+ "voiceover_lang": "en",
+ "voiceover": "Sorakaya sambar, ready in 30 minutes. [pause] Cook bottle gourd with toor dal, add tamarind and sambar powder, and finish with a hot ghee tadka. [pause] Pure Organic Zone brings organic bottle gourd, drumsticks and fresh vegetables to your home in Hyderabad in 60 to 90 minutes. Order on our website, or download the Pure Organic Zone app on the App Store or Google Play for better prices, and subscribe daily, weekly or monthly.",
+ "caption": "Sorakaya sambar in 30 minutes: organic bottle gourd ₹60 in Hyderabad, at your door in 60–90 min 🍲 సొరకాయ సాంబార్ ఇలా చేయండి\n💬 Sambar tonight: with hot rice and ghee, or with idli? 👇\n\nSave this recipe (serves 4) 👇\n🛒 You need: ½ bottle gourd, peeled and cubed · ¾ cup toor dal · 1 tomato · 1 onion · 2 green chillies · 2 tbsp sambar powder · lemon-size tamarind, soaked · ½ tsp turmeric · salt · tadka: 1 tbsp ghee, mustard, cumin, 2 dry red chillies, curry leaves, a pinch of hing\n1️⃣ Pressure-cook dal, gourd, tomato, turmeric and 2½ cups water, 3 whistles.\n2️⃣ Add onion, chillies, tamarind water, sambar powder and salt; boil 10 min.\n3️⃣ Heat ghee, crackle the tadka, pour it over.\nGot drumsticks or carrot? Add them in step 2.\n\n👉 Organic Bottle Gourd ₹60\n🛒 https://pureorganiczone.com/product/bottle-gourd-uqvhsv?utm_source=instagram&utm_medium=reel&utm_campaign=wed_sorakaya_sambar (link in bio on Instagram)\n🧺 Same sambar, same delivery: drumsticks ₹80 https://pureorganiczone.com/product/organic-drumsticks-CXyLVV?utm_source=instagram&utm_medium=reel&utm_campaign=wed_sorakaya_sambar · carrot ₹45 https://pureorganiczone.com/product/organic-orange-carrot-dWvwoG?utm_source=instagram&utm_medium=reel&utm_campaign=wed_sorakaya_sambar · tomato ₹42 https://pureorganiczone.com/product/tomato-T2QkyT?utm_source=instagram&utm_medium=reel&utm_campaign=wed_sorakaya_sambar\n🥬 Set it once: subscribe weekly and fresh organic vegetables come every week, Hyderabad only.\n🍖 Weekend curry? Goat with bone from ₹299, never frozen https://pureorganiczone.com/product/goat-meat-with-bonewithout-bone-1kg-Seppf1?utm_source=instagram&utm_medium=reel&utm_campaign=wed_sorakaya_sambar\n📱 Better prices on the Pure Organic Zone app. Subscribe daily, weekly or monthly.\n📲 WhatsApp 9704518572: a real person confirms your order.\n📩 DM us VEGGIES and we will send you the link instantly\n\nSend this to the Kondapur friend who makes sambar every week 🍲\n\n#Sambar #SorakayaSambar #TeluguRecipes #Hyderabad #PureOrganicZone",
+ "first_comment": "📍 Organic vegetables near me in Hyderabad? 📩 DM us VEGGIES and we will send you the link instantly. 🍲 Bottle gourd ₹60 https://pureorganiczone.com/product/bottle-gourd-uqvhsv?utm_source=instagram&utm_medium=first_comment&utm_campaign=wed_sorakaya_sambar 🥬 Spinach ₹35 https://pureorganiczone.com/product/spinach-palak-7eUL4v?utm_source=instagram&utm_medium=first_comment&utm_campaign=wed_sorakaya_sambar · French beans ₹49 https://pureorganiczone.com/product/french-beans-YxRcCw?utm_source=instagram&utm_medium=first_comment&utm_campaign=wed_sorakaya_sambar 🥚 Original Country Eggs ₹120 https://pureorganiczone.com/product/original-country-eggs-MAPJsd?utm_source=instagram&utm_medium=first_comment&utm_campaign=wed_sorakaya_sambar 🐓 Natu kodi, never frozen: Village country chicken ₹689 https://pureorganiczone.com/product/original-village-grown-naatu-kodi-Zem4y1?utm_source=instagram&utm_medium=first_comment&utm_campaign=wed_sorakaya_sambar 🧺 Weekly veg subscription: set it once, fresh every week, 60–90 min delivery, Hyderabad only. 📲 WhatsApp 9704518572: a real person confirms your order. 📱 Better prices on the Pure Organic Zone app.",
+ "pinterest_text": "Sorakaya sambar (bottle gourd sambar) recipe, Telugu style, in 30 min 🍲 Dal + gourd 3 whistles, tamarind + sambar powder 10 min, ghee tadka.\n👉 Organic bottle gourd ₹60, Hyderabad in 60–90 min\n🛒 https://pureorganiczone.com/product/bottle-gourd-uqvhsv?utm_source=pinterest&utm_medium=pin&utm_campaign=wed_sorakaya_sambar\n📱 Website or the Pure Organic Zone app\n#Sambar #TeluguRecipes #Hyderabad",
+ "viral_ref": "To be filled by the daily task's viral check on 23 Dec (pattern to keep: tadka hitting the finished sambar in frame 1 + dish name on screen).",
+ "audience": "Hyderabad home cooks who buy vegetables weekly (Kondapur, Gachibowli, Kukatpally); existing veg buyers -> weekly subscription"
+}
