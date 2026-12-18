@@ -352,3 +352,5 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-18 11:15,472208846,instagram,~16,131,151,1,0,0,"Pongal unchanged since 08:30 (131 at ~13 h); palakura 219, makhana 168, keema 243 also unchanged"
 2026-12-18 11:15,472208846,facebook,~16,,281,,,,"First FB pongal row: 281 views, 1 like (FBRE01 query); palakura FB 77, makhana 91, keema 70 views"
 2026-12-18 11:15,-,instagram_followers,,,,,,,"IGEV unchanged (16 Dec 43,442 +3/-22); YouTube only makhana 61 returned; LinkedIn and Pinterest no rows; combined date-range query returned 0 IG/FB rows again, read via IGRE01/FBRE01"
+2026-12-18 23:10,472208846,linkedin,~28,3,2,1,,,"First pongal LinkedIn row (3 impressions, 2 views); IG 131 / 151, FB 281, palakura 219 / FB 77, makhana 168 / YT 61 all same as 11:15"
+2026-12-18 23:10,473871946,linkedin,~4,,,1,,,"Fri 18 natu kodi: first LinkedIn row (impressions not filled yet); PUBLISHED on IG/FB/YouTube/LinkedIn; no IG/FB/YouTube rows at ~4 h (normal); IGEV still 16 Dec 43,442"
