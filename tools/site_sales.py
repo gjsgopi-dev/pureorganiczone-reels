@@ -37,13 +37,15 @@ def parse(page):
             o, _ = dec.raw_decode(s, m.start())
         except Exception:
             continue
-        if "unit_price" not in o:
+        if "unit_price" not in o or "name" not in o:
             continue
+        if "slug" not in o and o["id"] in out:
+            continue  # partial copy of a product already read (no slug); keep the full one
         b = o.get("brand") if isinstance(o.get("brand"), dict) else {}
         price, d = o["unit_price"], o.get("discount") or 0
         offer = price - d if o.get("discount_type") == "flat" else round(price * (1 - d / 100), 2)
         out[o["id"]] = {
-            "id": o["id"], "name": o["name"], "slug": o["slug"],
+            "id": o["id"], "name": o["name"], "slug": o.get("slug", ""),
             "vendor": (b.get("name") or "").strip() or ("Pure Organic Zone" if o.get("added_by") == "admin" else ""),
             "offer_price": offer, "mrp": price,
             "orders": o.get("order_details_count") or 0, "wishlist": o.get("wish_list_count") or 0,
