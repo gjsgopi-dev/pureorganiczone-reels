@@ -349,3 +349,6 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-18 08:30,467034942,instagram,~85,243,,,2,,Keema was 235; YouTube 108 (was 106)
 2026-12-18 08:30,465848961,instagram,~119,1312,,,0,,"Vepudu was 1,303; YouTube 134 (was 131)"
 2026-12-18 08:30,-,instagram_followers,,,,,,,"IGEV 16 Dec 43,442 (raw +3/-22; 15 Dec 43,476); IG/FB Reel rows by date-range query returned 0 rows this run, values read via IGRE01 query; FB numbers not returned; Pinterest no rows"
+2026-12-18 11:15,472208846,instagram,~16,131,151,1,0,0,"Pongal unchanged since 08:30 (131 at ~13 h); palakura 219, makhana 168, keema 243 also unchanged"
+2026-12-18 11:15,472208846,facebook,~16,,281,,,,"First FB pongal row: 281 views, 1 like (FBRE01 query); palakura FB 77, makhana 91, keema 70 views"
+2026-12-18 11:15,-,instagram_followers,,,,,,,"IGEV unchanged (16 Dec 43,442 +3/-22); YouTube only makhana 61 returned; LinkedIn and Pinterest no rows; combined date-range query returned 0 IG/FB rows again, read via IGRE01/FBRE01"
