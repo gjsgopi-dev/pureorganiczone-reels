@@ -360,3 +360,7 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-19 08:15,472208846,facebook,~37,,344,,,,"Pongal FB 281 -> 344 views, 2 likes (best weekday FB Reel this week)"
 2026-12-19 08:15,470527300,instagram,~61,230,264,1,2,0,Palakura 219 -> 230; FB 77 -> 79
 2026-12-19 08:15,-,instagram_followers,,,,,,,"IGEV 17 Dec 43,427 (+0/-14); YouTube, LinkedIn, Pinterest returned 0 rows by date range this run"
+2026-12-19 23:10,475437814,linkedin,~4,10,2,1,,,"Sat 19 biryani first LinkedIn row (10 impressions, 2 views); PUBLISHED on IG/FB/YouTube/LinkedIn; no IG/FB/YouTube rows at ~4 h (normal)"
+2026-12-19 23:10,473871946,linkedin,~28,5,2,1,,,"Natu kodi LinkedIn 5 impressions / 2 views; IG 142 / FB 25 unchanged since 08:15"
+2026-12-19 23:10,472208846,linkedin,~52,5,2,1,,,"Pongal LinkedIn 3 -> 5 impressions; IG 154 / FB 344 unchanged"
+2026-12-19 23:10,470527300,linkedin,~76,15,3,1,,,"Palakura LinkedIn 12 -> 15 impressions; IG 230 / FB 79 unchanged; IGEV still 17 Dec 43,427 (+0/-14); YouTube and Pinterest 0 rows"
