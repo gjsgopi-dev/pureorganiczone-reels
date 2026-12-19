@@ -354,3 +354,9 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-18 11:15,-,instagram_followers,,,,,,,"IGEV unchanged (16 Dec 43,442 +3/-22); YouTube only makhana 61 returned; LinkedIn and Pinterest no rows; combined date-range query returned 0 IG/FB rows again, read via IGRE01/FBRE01"
 2026-12-18 23:10,472208846,linkedin,~28,3,2,1,,,"First pongal LinkedIn row (3 impressions, 2 views); IG 131 / 151, FB 281, palakura 219 / FB 77, makhana 168 / YT 61 all same as 11:15"
 2026-12-18 23:10,473871946,linkedin,~4,,,1,,,"Fri 18 natu kodi: first LinkedIn row (impressions not filled yet); PUBLISHED on IG/FB/YouTube/LinkedIn; no IG/FB/YouTube rows at ~4 h (normal); IGEV still 16 Dec 43,442"
+2026-12-19 08:15,473871946,instagram,~13,142,155,1,0,0,"Fri 18 natu kodi first IG row: 142 reach at ~13 h (pongal 131, palakura 172 at that age); IGRE01 query"
+2026-12-19 08:15,473871946,facebook,~13,,25,,,,"First FB natu kodi row: 25 views, 0 likes"
+2026-12-19 08:15,472208846,instagram,~37,154,184,1,1,0,"Pongal 131 -> 154 reach, first save"
+2026-12-19 08:15,472208846,facebook,~37,,344,,,,"Pongal FB 281 -> 344 views, 2 likes (best weekday FB Reel this week)"
+2026-12-19 08:15,470527300,instagram,~61,230,264,1,2,0,Palakura 219 -> 230; FB 77 -> 79
+2026-12-19 08:15,-,instagram_followers,,,,,,,"IGEV 17 Dec 43,427 (+0/-14); YouTube, LinkedIn, Pinterest returned 0 rows by date range this run"
