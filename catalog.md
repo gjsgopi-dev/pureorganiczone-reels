@@ -132,61 +132,61 @@ Meat prices on the site went up on 13 Nov 2026 (seen between 08:42 and 17:08 IST
 ## Vendors on the marketplace
 Pure Organic Hyderabad, Milletio The Global Grain, Divyams Natural Products, Auranectra Wellness, GreeNE Origins, Anika Organics and Naturals, Satjeevan Organic Store, Yashoda Organics, Induz Organic, and more. Vendor spotlight Reels may name a vendor and its category, but never invent facts about a vendor's farms, founders or certifications.
 
-## Best sellers by real orders (site data, 14 Dec 2026 08:44 IST, from tools/site_sales.py)
-Order lines on pureorganiczone.com so far: 7,614. Hyderabad fresh food is 6,767 (89%). "New" = order lines added 7 Dec 08:41 -> 14 Dec 08:44: 42 new lines vs 30 the week before (37 Hyderabad fresh, 5 pan-India). The new Village Country Chicken SKINLESS listing also took +1 on Wed 9 (first seen this week, so not in the table). Other first-seen listings (Kethri Maharaj Rice, Shevades Lime Pickle, NATSBYTE A2 ghee, Cherries, Dried Strawberry, Halim/Black/White Sesame, Sugarfree Amla Candy) are relistings and not counted. The counter moves once a day (~16:52 snapshot) and misses app/WhatsApp orders, so read Reel effects by day. This week goat with bone led (+6: three on Sun 13 after the 09:10 village vepudu, none after the Mon/Wed/Fri/Sat Reels except +1 Wed before the charu and +1 Fri before pick-your-cut), village country chicken +3 (+1 skinless; Wed 9 before the charu and Sun 13 under the vepudu caption line, 0 in the 48 h after the natu kodi charu), spinach +3 (top veg). Two unprompted fresh baskets on Tue 8 and Wed 9 (spinach, beans, coriander, carrot, tomato, ladies finger, ridge gourd + fruit) gave 17 of the 42 lines with no veg Reel. Keema +1 (Tue 8), sheep with bone +1, sheep boneless +1. Prices cut since 7 Dec: goat/sheep with bone ₹549/₹540 -> ₹299, boneless ₹649/₹639 -> ₹399, keema ₹649 -> ₹399, pomegranate ₹185 -> ₹136. Tomato, coriander (Sat 12 add-on), Shevades masala (Sun 13 add-on), groundnut oil (Mon 7 add-on), palm jaggery, Malliga, cashew (Tue 8) and seeds combo (Thu 10) sold 0 after their Reels. Refresh with `python3 tools/site_sales.py --vendors`.
+## Best sellers by real orders (site data 21 Dec 2026 08:43 IST, from tools/site_sales.py --vendors; own Hyderabad counts frozen at 17 Dec 23:08)
+Order lines on pureorganiczone.com so far: 7,605 (7,614 last week: delisted products took their counts with them). Hyderabad fresh food (Pure Organic Hyderabad) is 6,784 (89%). "New" = order lines added 14 Dec 08:42 -> 21 Dec 08:43: 23 new lines vs 42 the week before (17 Hyderabad fresh Mon 14–Thu 17, 6 pan-India). **Our own Hyderabad products left the site at ~07:53 Fri 18 Dec and their pages return 404 since 20 Dec**, so own counts below stop at the 17 Dec 23:08 snapshot and Fri–Sun meat sales (WhatsApp) are invisible to the counter. The site moved to a new JS front end on 20 Dec; tools/site_sales.py now reads the public product JSON. This week goat with bone +4 and boneless +4 led (mostly Tue 16 before the palakura Reel and Wed 17), sheep with bone +2, village CC +3 (with skin +1, skinless +2), Sonali, paya, sheep boneless and country eggs +1 each. Lead products of every Reel sold 0 (keema, makhana, spinach, Mysore Malliga rice); caption lines sold (goat with bone / boneless, A2 ghee combo). Veg: 0 lines all week. 27 listings were first seen this week (relistings, not counted); Yashoda Organics and 31 own Hyderabad items are no longer listed. Refresh with `python3 tools/site_sales.py --vendors`.
 | Orders | New | Product | Offer | Page |
 |---|---|---|---|---|
-| 816 | +6 | Mutton(Goat Meat With Bone) | ₹299 | /product/goat-meat-with-bonewithout-bone-1kg-Seppf1 |
-| 594 | +2 | Mutton(Goat Meat Boneless) | ₹399 | /product/goat-meat-boneless-1kg-2Djxva |
-| 511 | +1 | Mutton(Sheep Meat With Bone) | ₹299 | /product/sheep-meat-with-bonewithout-bone-1kg-FF74Q5 |
-| 490 | +3 | Chicken(Village Country Chicken) with Skin | ₹689 | /product/original-village-grown-naatu-kodi-Zem4y1 |
-| 427 | +3 | Spinach (Palak) - Organic | ₹35 | /product/spinach-palak-7eUL4v |
-| 289 | +2 | French Beans - Organic | ₹49 | /product/french-beans-YxRcCw |
-| 277 | +1 | Mutton - Keema / Mince Goat | ₹399 | /product/mutton-mince-goat-keema-7PsXvI |
-| 260 | +1 | Ridge Gourd - Organic | ₹44 | /product/ridge-gourd-JMH9q0 |
-| 254 | +2 | Coriander - Organic | ₹45 | /product/coriander-fuhkD4 |
-| 223 | +2 | Orange Carrot - Organic | ₹45 | /product/organic-orange-carrot-dWvwoG |
+| 820 | +4 | Mutton(Goat Meat With Bone) | ₹299 | /product/goat-meat-with-bonewithout-bone-1kg-Seppf1 |
+| 598 | +4 | Mutton(Goat Meat Boneless) | ₹399 | /product/goat-meat-boneless-1kg-2Djxva |
+| 513 | +2 | Mutton(Sheep Meat With Bone) | ₹299 | /product/sheep-meat-with-bonewithout-bone-1kg-FF74Q5 |
+| 491 | +1 | Chicken(Village Country Chicken) with Skin | ₹689 | /product/original-village-grown-naatu-kodi-Zem4y1 |
+| 427 | 0 | Spinach (Palak) - Organic | ₹35 | /product/spinach-palak-7eUL4v |
+| 289 | 0 | French Beans - Organic | ₹49 | /product/french-beans-YxRcCw |
+| 277 | 0 | Mutton - Keema / Mince Goat | ₹399 | /product/mutton-mince-goat-keema-7PsXvI |
+| 260 | 0 | Ridge Gourd - Organic | ₹44 | /product/ridge-gourd-JMH9q0 |
+| 254 | 0 | Coriander - Organic | ₹45 | /product/coriander-fuhkD4 |
+| 223 | 0 | Orange Carrot - Organic | ₹45 | /product/organic-orange-carrot-dWvwoG |
 | 214 | 0 | Bottle Gourd - Organic | ₹60 | /product/bottle-gourd-uqvhsv |
-| 211 | +2 | Tomato - Organic | ₹42 | /product/tomato-T2QkyT |
-| 202 | +2 | Ladies Finger - Organic | ₹46 | /product/ladies-finger-wNGjQs |
-| 170 | 0 | Original Country Eggs | ₹120 | /product/original-country-eggs-MAPJsd |
-| 161 | +2 | Fruits - Organic Yellow Banana | ₹39 | /product/yellow-banana-TWYx24 |
+| 211 | 0 | Tomato - Organic | ₹42 | /product/tomato-T2QkyT |
+| 202 | 0 | Ladies Finger - Organic | ₹46 | /product/ladies-finger-wNGjQs |
+| 171 | +1 | Original Country Eggs | ₹120 | /product/original-country-eggs-MAPJsd |
+| 161 | 0 | Fruits - Organic Yellow Banana | ₹39 | /product/yellow-banana-TWYx24 |
 | 151 | 0 | Drumsticks - Organic | ₹80 | /product/organic-drumsticks-CXyLVV |
 | 145 | 0 | Cucumber (Kheera) - Organic | ₹32 | /product/cucumber-kheera-I6yehl |
 | 144 | 0 | Ivy Gourd - Organic | ₹40 | /product/ivy-gourd-LbjNa7 |
-| 142 | +1 | Mutton(Sheep Meat Boneless) | ₹399 | /product/sheep-meat-boneless-1kg-cu7k0a |
-| 136 | +1 | Fruits - Organic Papaya | ₹169 | /product/papaya-DkFzN3 |
-| 123 | +1 | Fruits - Organic Pomegranate | ₹136 | /product/organic-pomegranate-8CMraT |
-| 123 | 0 | Chicken(Sonali Country Chicken) | ₹549 | /product/sonali-nattu-kodi-live-weight-13kg-lBVAgl |
-| 115 | +1 | Fruits - Organic Dragon fruit | ₹175 | /product/darogn-fruit-CCLztm |
+| 143 | +1 | Mutton(Sheep Meat Boneless) | ₹399 | /product/sheep-meat-boneless-1kg-cu7k0a |
+| 136 | 0 | Fruits - Organic Papaya | ₹169 | /product/papaya-DkFzN3 |
+| 124 | +1 | Chicken(Sonali Country Chicken) | ₹549 | /product/sonali-nattu-kodi-live-weight-13kg-lBVAgl |
+| 123 | 0 | Fruits - Organic Pomegranate | ₹136 | /product/organic-pomegranate-8CMraT |
+| 115 | 0 | Fruits - Organic Dragon fruit | ₹175 | /product/darogn-fruit-CCLztm |
 | 110 | 0 | Onions - Organic | ₹55 | /product/onions-Rzdwoz |
 
-## Vendor best sellers (for Vendor Spotlight story Reels; site data 14 Dec 2026 08:44 IST)
-Vendors are the brands that sell on our marketplace. Use the brand name exactly as on the site. Never use a vendor's logo, photos or videos unless the owner says that vendor agreed; AI scenes and our captions only. "New" = order lines 7 Dec 08:41 -> 14 Dec 08:44. Grew this week with no Reel behind them: Milletio The Global Grain +3 (Choco Berry Crunch, Nutty Choco Delight ₹61.75, Almond Coffee Bliss ₹89, all on Sat 12; first Milletio orders in weeks; caption line on Tue 15 makhana), PURANIC +1 (Desi Khand ₹149, Tue 8, its first order), Auranectra Wellness +1 (Ortho Prash ₹1,274.32, Tue 8; second week running after the curcumin latte on 6 Dec). With a Reel: Divyams palm jaggery 0 after the Tue 8 paramannam (and Veda Bharath Malliga, Induz cashew, Two Farmer A2 combo 0 as its caption lines), Best Offer Deals seeds combo 0 after the Thu 10 protein ranking, Universal groundnut oil 0 under the Mon 7 marag, Shevades masala 0 under the Sun 13 vepudu (0 under the Sun 6 pulusu too). Next to feature: Milletio (Tue 15 makhana caption + first comment, already written; lead a pan-India snack Reel with Choco Berry Crunch if it sells again), PURANIC Desi Khand ₹149 as the sweetener line of a sakkarai/sweet pongal or paramannam (Dhanurmasam/Sankranti), Auranectra only as a caption line (no health claims). Stop adding Shevades masala as the weekend goat add-on (0 after two Sunday Reels).
+## Vendor best sellers (for Vendor Spotlight story Reels; site data 21 Dec 2026 08:43 IST)
+Vendors are the brands that sell on our marketplace. Use the brand name exactly as on the site. Never use a vendor's logo, photos or videos unless the owner says that vendor agreed; AI scenes and our captions only. "New" = order lines 14 Dec 08:42 -> 21 Dec 08:43. **Grew this week (feature next):** Best Offer Deals +3 (Combo - A2 Bilona Cow Ghee ₹999 as the pongal add-on, Nutri Seeds combo ₹490 and Festival of Flavors combo ₹1,599, all in the 18 Dec 16:52 tick; the ghee combo is now the default add-on line on Telugu breakfast/dish Reels), ANIKA ORGANICS AND NATURALS +1 (Putnala Karam Podi ₹60 on Wed 16, no Reel; Tue 22 podi annam leads it), TummyFriendly Foods +1 (Organic Sprouted Ragi, Almond, Dates Porridge Mix ₹299 on Tue 15, no Reel: next pan-India breakfast lead), Auranectra Wellness +1 (Nutritional Shake Mix - Butter Scotch ₹1,615, 3rd week running; caption line only, no health claims). 0 this week: Milletio (after +3 last week; Choco Berry Crunch line under makhana sold 0), The Great Himalaya Food Company (makhana lead, 0), Veda Bharath (Malliga rice lead, 0), PURANIC (Desi Khand line, 0), GreeNE Origins (pepper line, 0), Shevades (masala line, 0). Yashoda Organics is no longer listed (do not link). Divyams Niger Oil now ₹405.
 | Vendor | Orders | New | Best products (orders, offer price) |
 |---|---|---|---|
-| Milletio The Global Grain | 125 | +3 | Choco Berry Crunch (35, +1, ₹61.75), Nutty Choco Delight (21, +1, ₹61.75), Sesame Date Fusion (20, ₹61.75) |
-| Auranectra Wellness | 76 | +1 | Nutritional Shake Mix - Butter Scotch (14, ₹1,615), Git 14 Drops (7, ₹679.32), Ortho Soul Nutrient Powder With Akba (5, ₹2,903.60) |
-| Divyams Natural Products | 75 | +0 | Raw Rice Seeraga samba/ Jeera Rice (13, ₹117), Jasmine Rice /Thooyamalli rice (11, ₹85.50), Oil - Niger Oil (10, ₹297) |
-| GreeNE Origins | 70 | +0 | Meghalaya Black Pepper Corn (17, ₹138.61), Assam Green Tea loose leaves- for Immunity Boosting/Weight Loss (15, ₹129.37), Ing Makhir Organic Ginger Powder (14, ₹137.68) |
-| Yashoda Organics (SHOP CLOSED on the site, seen 17 Dec: do not link) | 47 | +0 | Crystal Salt (Sea Salt) (13, ₹36), Oil - Cold Pressed Mustard Oil (11, ₹90), Oil - Cold Pressed Sesame Oil (9, ₹108) |
-| Best Offer Deals | 47 | +0 | Combo - Nutri Seeds - Power of 4 Super Seeds (12, ₹490), Combo - Festival of Flavors (9, ₹1,599), Combo - A2 Bilona Cow Ghee (6, ₹999) |
-| ANIKA ORGANICS AND NATURALS | 39 | +0 | Kakara Karam Podi (7, ₹60), Putnala Karam Podi (6, ₹60), Munagaku Karam podi (6, ₹65) |
-| SATJEEVAN ORGANIC STORE | 36 | +0 | Organic Dried Anjeer Figs (6, ₹441), Organic Raw Brazilnuts (6, ₹1,161), Organic Raw Akhrot Walnuts (4, ₹441) |
-| Veda Bharath | 29 | +0 | Mysore Malliga Rice (18, ₹199), Bahurupi Rice (8, ₹199), Kethri Maharaj Rice (3, ₹220) |
-| Shevades Products | 27 | +0 | Masala - Chicken/Mutton (9, ₹51), Mix Fruit Jam (5, ₹36), Mango Jam (2, ₹32) |
-| TummyFriendly Foods | 24 | +0 | Organic Sprouted Ragi, Almond, Dates Porridge Mix (4, ₹299), Combo Pack - Little,Barnyard,Kodo,Gluten-Free Little Millet (3, ₹277), Millet Coconut Cookies (3, ₹99) |
-| Induz Organic | 20 | +0 | Almonds (8, ₹392), Cashew (7, ₹405), Pumpkin Seed (3, ₹135.50) |
-| Doctor Moringa | 19 | +0 | Moringa  Herbal Tea (Tulsi) (4, ₹225), Moringa Handmade Multani Mitti Soap (Bathing) (4, ₹85), Moringa Powder (3, ₹199) |
-| Deccan Mudra | 17 | +0 | Low GI Single Polish Rice (10, ₹189.05), Low GI Brown Rice (7, ₹185.25) |
-| Pragna Herbals & Naturals | 17 | +0 | Pragna's Bhavachi (Bavanchalu) Powder (7, ₹100), Pragna's Hadjod Powder(Nalleru) (6, ₹100), Pragna's Apamarga Powder (Uttareni) (3, ₹100) |
-| Anant Organics | 16 | +0 | Organic Dhaga Mishri (16, ₹220) |
-| UNIVERSAL SUPER FOODS | 14 | +0 | Oil - Groundnut Oil (4, ₹400), Oil - Hulled white Sesame Oil (4, ₹600), Oil - Coconut Oil (3, ₹750) |
-| GroPure Organic | 12 | +0 | Quinoa (7, ₹99), Hemp Seeds (5, ₹179) |
-| Rahasya | 9 | +0 | Oil - Groundnut Oil (3, ₹397.14), Liquid jaggary (2, ₹85.71), Caster oil ( Erandel ) (2, ₹100) |
-| Anuttama | 8 | +0 | Choco Sip (Drinking chocolate powder) (2, ₹292.50), Gift Box with 4 Assorted chocolate Bars (2, ₹854.05), Raisin / Chocolate Coated / 62% Dark (2, ₹270) |
-| Nirvana Organics | 6 | +0 | Apricot Jam (6, ₹284.05), Ragi Cookies (0, ₹236.55) |
-| Adithi Enterprises | 6 | +0 | Banana Sanitary Pads (6, ₹98), Panty Liners (0, ₹139), Bamboo Sanitary Pads (0, ₹98) |
-| Adya Organics | 6 | +0 | Til Gud Laddus (4, ₹629.10), Jeera Biscuits (2, ₹125.10) |
-| Miracles Mushroom | 6 | +0 | Miracles Mushroom Dried Tremella ( White Fungus)Mushroom (4, ₹325), Miracles Mushroom Dried Lion’s Mane Mushroom (2, ₹690), Miracles Mushroom Dried Shiitake Mushroom (0, ₹170) |
-| YB Natural Products | 5 | +0 | Sea Salt (5, ₹46.66) |
+| Milletio The Global Grain | 125 | 0 | Choco Berry Crunch (35, ₹61.75), Nutty Choco Delight (21, ₹61.75), Sesame Date Fusion (20, ₹61.75) |
+| Divyams Natural Products | 89 | 0 | Raw Rice Seeraga samba/ Jeera Rice (13, ₹117), Jasmine Rice /Thooyamalli rice (11, ₹85.50), Oil - Niger Oil (10, ₹405) |
+| Auranectra Wellness | 77 | +1 | Nutritional Shake Mix - Butter Scotch (15, +1, ₹1,615), Git 14 Drops (7, ₹679.32), Ortho Soul Nutrient Powder With Akba (5, ₹2,903.60) |
+| GreeNE Origins | 70 | 0 | Meghalaya Black Pepper Corn (17, ₹138.61), Assam Green Tea loose leaves- for Immunity Boosting/Weight Loss (15, ₹129.37), Ing Makhir Organic Ginger Powder (14, ₹137.68) |
+| Best Offer Deals | 50 | +3 | Combo - Nutri Seeds - Power of 4 Super Seeds (13, +1, ₹490), Combo - Festival of Flavors (10, +1, ₹1,599), Combo - A2 Bilona Cow Ghee (7, +1, ₹999) |
+| ANIKA ORGANICS AND NATURALS | 40 | +1 | Kakara Karam Podi (7, ₹60), Putnala Karam Podi (7, +1, ₹60), Munagaku Karam podi (6, ₹65) |
+| SATJEEVAN ORGANIC STORE | 36 | 0 | Organic Dried Anjeer Figs (6, ₹441), Organic Raw Brazilnuts (6, ₹1,161), Organic Raw Akhrot Walnuts (4, ₹441) |
+| Shevades Products | 27 | 0 | Masala - Chicken/Mutton (9, ₹51), Mix Fruit Jam (5, ₹36), Mango Jam (2, ₹32) |
+| Veda Bharath | 26 | 0 | Mysore Malliga Rice (18, ₹199), Bahurupi Rice (8, ₹199) |
+| TUMMYFRIENDLY FOODS (OPC) PRIVATE LIMITED | 25 | +1 | Organic Sprouted Ragi, Almond, Dates Porridge Mix (5, +1, ₹299), Combo Pack - Little,Barnyard,Kodo,Gluten-Free Little Millet (3, ₹277), Millet Coconut Cookies (3, ₹99) |
+| Induz Organic | 20 | 0 | Almonds (8, ₹392), Cashew (7, ₹405), Pumpkin Seed (3, ₹135.50) |
+| DOCTOR MORINGA | 19 | 0 | Moringa  Herbal Tea (Tulsi) (4, ₹225), Moringa Handmade Multani Mitti Soap (Bathing) (4, ₹85), Moringa Powder (3, ₹199) |
+| Deccan Mudra | 17 | 0 | Low GI Single Polish Rice (10, ₹189.05), Low GI Brown Rice (7, ₹185.25) |
+| Pragna Herbal & Naturals | 17 | 0 | Pragna's Bhavachi (Bavanchalu) Powder (7, ₹100), Pragna's Hadjod Powder(Nalleru) (6, ₹100), Pragna's Apamarga Powder (Uttareni) (3, ₹100) |
+| Anant Organics | 16 | 0 | Organic Dhaga Mishri (16, ₹220) |
+| UNIVERSAL SUPER FOODS | 14 | 0 | Oil - Groundnut Oil (4, ₹400), Oil - Hulled white Sesame Oil (4, ₹600), Oil - Coconut Oil (3, ₹750) |
+| Rahasya Organics | 13 | 0 | Oil - Groundnut Oil (3, ₹397.14), Liquid jaggary (2, ₹85.71), Oil - Coconut Oil (2, ₹200) |
+| GroPure Organic Farm | 12 | 0 | Quinoa (7, ₹99), Hemp Seeds (5, ₹179) |
+| ANUTTAMA PRODUCTS | 8 | 0 | Choco Sip (Drinking chocolate powder) (2, ₹292.50), Gift Box with 4 Assorted chocolate Bars (2, ₹854.05), Raisin / Chocolate Coated / 62% Dark (2, ₹270) |
+| Nirvana Organics | 6 | 0 | Apricot Jam (6, ₹284.05), Ragi Cookies (0, ₹236.55) |
+| Adithi Enterprises | 6 | 0 | Banana Sanitary Pads (6, ₹98), Panty Liners (0, ₹139), Bamboo Sanitary Pads (0, ₹98) |
+| Organic Eater | 6 | 0 | Chanoli (4, ₹157.70), Brown Poha (1, ₹104.50), Pasta (1, ₹76) |
+| Adya Organics | 6 | 0 | Til Gud Laddus (4, ₹629.10), Jeera Biscuits (2, ₹125.10) |
+| Miracles Mushroom | 6 | 0 | Miracles Mushroom Dried Tremella ( White Fungus)Mushroom (4, ₹325), Miracles Mushroom Dried Lion’s Mane Mushroom (2, ₹690), Miracles Mushroom Dried Shiitake Mushroom (0, ₹170) |
+| YB Natural Products | 5 | 0 | Sea Salt (5, ₹46.66) |
