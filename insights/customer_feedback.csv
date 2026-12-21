@@ -338,3 +338,5 @@ date,chat_id,channel,type,product,summary,outcome
 2026-12-20,-,web,own_reviews,-,8 PM: web search finds no new public reviews of Pure Organic Zone (Trustpilot page only); Metricool shows no new comments on Reels,no 1-2 star reviews seen; no alert
 2026-12-21,-,all,none,-,11 AM: no chats active since the 8 AM check (none since 20 Dec vendor pitch); 571 replies left (low=false),no follow-ups (nobody eligible)
 2026-12-21,-,web,own_reviews,-,"11 AM: web search finds no new public reviews (Trustpilot page only, 0-1 reviews; app listing on appgoblin has no review text); Metricool shows no new comments",no 1-2 star reviews seen; no alert
+2026-12-21,-,all,none,-,"8 PM: no chats active since the 5 PM check (none since 20 Dec); 571 replies left (low=false) but get_subscription_info now shows plan blank, is_trial false, ends_at 2026-12-21 12:29 IST; 5 old needs_operator chats (13 Dec and earlier) unchanged",no follow-ups (nobody eligible); owner told about the plan end date
+2026-12-21,-,web,own_reviews,-,8 PM: web search finds no new public reviews (Trustpilot page only); Metricool shows no new comments,no 1-2 star reviews seen; no alert

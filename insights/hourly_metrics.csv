@@ -379,3 +379,4 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-21 08:15,473871946,instagram,~61,184,203,1,0,0,Fri 18 natu kodi IG 172 -> 184; FB 49 -> 50; no YouTube row
 2026-12-21 08:15,472208846,instagram,~85,163,192,1,1,0,Pongal IG 160 -> 163; FB 348 -> 349; YouTube 367 (unchanged)
 2026-12-21 08:15,-,instagram_followers,,,,,,,"IGEV 19 Dec 43,405 (+5/-23; 18 Dec 43,422); YouTube rows only up to 17 Dec posts; Pinterest not connected. NOTE: Metricool returns 0 IG/FB reel rows when >~8 metrics are asked at once; ask in small groups"
+2026-12-21 20:10,477840345,instagram,~1,,,,,,"Mon 21 mutton dalcha PUBLISHED 19:00 on IG (https://www.instagram.com/reel/DhNmA9Cupk5/), FB (https://facebook.com/reel/1413251487383251), YouTube (https://www.youtube.com/shorts/GN-smSRDFRs), LinkedIn; no metric rows at ~1 h (normal). All other IG/FB/YouTube/LinkedIn rows and IGEV (19 Dec 43,405) identical to 08:15"
