@@ -381,3 +381,8 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-21 08:15,-,instagram_followers,,,,,,,"IGEV 19 Dec 43,405 (+5/-23; 18 Dec 43,422); YouTube rows only up to 17 Dec posts; Pinterest not connected. NOTE: Metricool returns 0 IG/FB reel rows when >~8 metrics are asked at once; ask in small groups"
 2026-12-21 20:10,477840345,instagram,~1,,,,,,"Mon 21 mutton dalcha PUBLISHED 19:00 on IG (https://www.instagram.com/reel/DhNmA9Cupk5/), FB (https://facebook.com/reel/1413251487383251), YouTube (https://www.youtube.com/shorts/GN-smSRDFRs), LinkedIn; no metric rows at ~1 h (normal). All other IG/FB/YouTube/LinkedIn rows and IGEV (19 Dec 43,405) identical to 08:15"
 2026-12-21 23:10,477840345,instagram,~4,,,,,,"Mon 21 dalcha: no IG/FB/YouTube/LinkedIn rows yet at ~4 h (normal lag; biryani first IG row ~13 h). All other IG/FB/YouTube/LinkedIn rows and IGEV (19 Dec 43,405) identical to 20:10; Pinterest not connected"
+2026-12-22 08:15,477840345,instagram,~13,172,185,1,1,1,Mon 21 dalcha first IG row (1 share); FB 43 views; LinkedIn 1 impression; no YouTube row yet
+2026-12-22 08:15,476581909,instagram,~47,155,168,1,1,0,Sun 20 pepper fry IG 147 -> 155; FB 29 -> 47; LinkedIn 9; YouTube FIRST ROW 5 views (dish-first title)
+2026-12-22 08:15,475437814,instagram,~61,183,189,1,1,0,Sat 19 biryani IG 172 -> 183; FB 28 -> 32; LinkedIn 14; YouTube FIRST ROW 29 views (phrase-first title)
+2026-12-22 08:15,473871946,youtube,~85,,179,1,,,"Fri 18 natu kodi Short FIRST ROW 179 views (phrase-first title Chicken shop near me...). YouTube also: pongal 367 -> 449, palakura 1,104 -> 1,126, makhana 102 -> 106, keema 108 -> 109"
+2026-12-22 08:15,-,instagram_followers,,,,,,,"IGEV 20 Dec 43,394 (+2/-15; 19 Dec 43,405); Pinterest not connected"
