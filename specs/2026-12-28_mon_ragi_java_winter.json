@@ -1,0 +1,71 @@
+{
+ "note": "Written by Growth Watch 24 Dec 11:15 (no spec existed for Mon 28 Dec; the 24 Dec 8 AM note asked the 11 AM run or the daily task to write Mon 28-Wed 30). Decided, not held: Learnings 21 Dec Change 2 (weekday 19:00 = cheap Telugu veg/breakfast dish judged on YouTube + IG saves) + Change 3 (pan-India leads with small vendors that sold unprompted; TummyFriendly sprouted ragi porridge mix ₹299 sold +1 on 15 Dec with no Reel and is named as the next pan-India breakfast lead). Pan-India because our own Hyderabad shop pages are 404 since 18 Dec, so a Hyderabad veg dish has nothing buyable; this product page is 200, open, ₹299 (MRP ₹349), 5 orders (product2 JSON 24 Dec 11:10). The 3 Dec ragi java Reel was the TOP IG reach of its week (1,216 reach, 4 saves, 2 shares, FB 125) but sold 0, so this version keeps the winning visuals and fixes the ask: price-first line 1 (as the podi annam breakout, 1,085 IG), a December/ammamma memory line, WhatsApp 'RAGI' ask (MyChatBot plan lapsed, DMs unanswered: no DM line), dish-first 'recipe Telugu style' YouTube title. Vendor 14-day rule clear (last TummyFriendly Reel 3 Dec). Ghee line worded 'for Sankranti sweets' (Sankranti 14 Jan is a fixed festival; no claim). Numbers only from insights/nutrition_facts.csv; the page's benefit lines (bones, brain, weaning) are NOT used; no baby/infant targeting. HeyGen: 13 credits left until 30 Dec, so build with 0 new video credits from reuse_clips.",
+ "format": "story",
+ "reel_format": "recipe",
+ "date": "2026-12-28",
+ "post_time": "19:00",
+ "ig_type": "REEL",
+ "title": "Ragi java recipe Telugu style: sprouted ragi porridge in 7 minutes, healthy winter breakfast",
+ "product_url": "https://pureorganiczone.com/product/organic-sprouted-ragi-almond-dates-porridge-mix-becEcU",
+ "addon_url": "https://pureorganiczone.com/product/protein-jaggery-bites-1meY5C",
+ "addon_url_2": "https://pureorganiczone.com/product/combo-pack-littlebarnyardkodogluten-free-little-millet-nmOhju",
+ "addon_url_3": "https://pureorganiczone.com/product/combo-a2-bilona-cow-ghee-QzAFyM",
+ "story_clips": [
+  {
+   "en": "Ragi java in 7 minutes",
+   "te": "రాగి జావ ఇలా చేయండి",
+   "start": 0.0,
+   "heygen_prompt": "ONLY if a reuse clip cannot be found: photorealistic vertical close-up, Telugu home kitchen, morning: a woman's hand ladles steaming reddish-brown ragi porridge from a small steel pot into a steel tumbler, banana slices beside it, window light, steam, slow push-in; face not in frame. No text, logos, labels or packets."
+  },
+  {
+   "en": "2 tsp mix, water, low flame",
+   "te": "2 చెంచాల మిక్స్, నీళ్లు, సన్నని మంట",
+   "start": 0.0,
+   "nutrition_card": {
+    "title": "Ragi, per 100 g",
+    "rows": [
+     [
+      "Calcium",
+      "364 mg",
+      "bones normal"
+     ],
+     [
+      "Fibre",
+      "11.2 g",
+      "daily fibre"
+     ],
+     [
+      "Iron",
+      "4.6 mg",
+      "haemoglobin"
+     ]
+    ],
+    "note": "Source: IFCT 2017, ICMR-NIN"
+   }
+  }
+ ],
+ "reuse_clips": {
+  "why": "13 HeyGen credits left (reset 30 Dec); the 3 Dec ragi java Reel (Metricool 451951097) already has both shots. Use 0 new video credits.",
+  "clips": [
+   {
+    "heygen_video_id": "find in the HeyGen account: the 3 Dec 'ladle pour into a steel tumbler' clip (scene 1 of ragi_java_breakfast_thursday)",
+    "shows": "payoff-first ladle pour of ragi java, banana on the side: open on it with a fast push-in"
+   },
+   {
+    "heygen_video_id": "f2beaadc07cf4d458e7dd88fdd9044b7",
+    "shows": "top-down whisk of ragi mix into water; from ~3 s it becomes ragi porridge with banana (3 Dec Reel). Use the porridge part for scene 2 and the pitch"
+   }
+  ],
+  "end": "store end segment cut from the 17 Dec pongal Reel (resource2 store clip is 403)"
+ },
+ "end_clip": "https://resource2.heygen.ai/video/1c1b805c3a7d44cfabe28ec83637cc10/original.mp4",
+ "voice_id": "080227efd3874821a1328e1b5ff1620f",
+ "voiceover_lang": "en",
+ "voiceover": "Ragi java, ready in seven minutes, banana on top. [pause] Two spoons of the mix in water or milk, low flame, keep stirring. Ragi has 364 milligrams of calcium per 100 grams; calcium helps keep bones normal. [pause] Pure Organic Zone brings this mix from TummyFriendly Foods, delivered all over India. Order on our website, or download the Pure Organic Zone app on the App Store or Google Play for better prices, and subscribe daily, weekly or monthly.",
+ "caption": "Ragi java in 7 minutes: sprouted ragi, almond & dates mix ₹299, delivered all over India 🥣 రాగి జావ ఇలా చేయండి\n💬 Ragi java: with milk or with buttermilk? 👇\n\nCold December mornings in Telugu homes started with ammamma's warm glass of ragi java. This mix keeps that habit in 7 minutes.\n\n🥄 Recipe · Save this recipe 👇\n1. 2 tsp mix + 1 cup water or milk, stir with no lumps\n2. Low flame 5–7 minutes, keep stirring\n3. Serve warm, slice a banana on top\n\n📊 Ragi per 100 g: calcium 364 mg (helps keep bones normal), fibre 11.2 g (IFCT 2017, ICMR-NIN)\n🌾 Sprouted ragi, almonds, dates; no added sugar, salt or preservatives (as the pack states)\n\n👉 Organic Sprouted Ragi, Almond & Dates Porridge Mix by TummyFriendly Foods, 200 g ₹299\n🛒 https://pureorganiczone.com/product/organic-sprouted-ragi-almond-dates-porridge-mix-becEcU?utm_source=instagram&utm_medium=reel&utm_campaign=mon_ragi_java_winter (link in bio on Instagram)\n🌾 Millets for the week: Little, Barnyard & Kodo Millet Combo ₹277 https://pureorganiczone.com/product/combo-pack-littlebarnyardkodogluten-free-little-millet-nmOhju?utm_source=instagram&utm_medium=reel&utm_campaign=mon_ragi_java_winter\n🍪 For the tiffin box: Protein Jaggery Bites ₹99 https://pureorganiczone.com/product/protein-jaggery-bites-1meY5C?utm_source=instagram&utm_medium=reel&utm_campaign=mon_ragi_java_winter\n🧈 For Sankranti sweets: Combo - A2 Bilona Cow Ghee ₹999 https://pureorganiczone.com/product/combo-a2-bilona-cow-ghee-QzAFyM?utm_source=instagram&utm_medium=reel&utm_campaign=mon_ragi_java_winter\n🐐 In Hyderabad? Goat with bone from ₹299, never frozen, cut fresh every day: send MUTTON on WhatsApp 9704518572 https://wa.me/919704518572\n📱 Better prices on the Pure Organic Zone app (App Store & Google Play). Subscribe daily, weekly or monthly.\n📲 Want the link? WhatsApp \"RAGI\" to 9704518572 https://wa.me/919704518572: a real person sends it and confirms your order\n\nSend this to the friend who skips breakfast on cold mornings 🥣\n\n#RagiJava #RagiPorridge #MilletRecipes #TeluguRecipes #PureOrganicZone",
+ "first_comment": "📲 Want the link? WhatsApp \"RAGI\" to 9704518572 https://wa.me/919704518572: a real person sends it and confirms your order. 🥣 Sprouted Ragi, Almond & Dates Porridge Mix by TummyFriendly Foods, 200 g ₹299, delivered all over India https://pureorganiczone.com/product/organic-sprouted-ragi-almond-dates-porridge-mix-becEcU?utm_source=instagram&utm_medium=first_comment&utm_campaign=mon_ragi_java_winter 🌾 Little, Barnyard & Kodo Millet Combo ₹277 https://pureorganiczone.com/product/combo-pack-littlebarnyardkodogluten-free-little-millet-nmOhju?utm_source=instagram&utm_medium=first_comment&utm_campaign=mon_ragi_java_winter 🍪 Protein Jaggery Bites ₹99 https://pureorganiczone.com/product/protein-jaggery-bites-1meY5C?utm_source=instagram&utm_medium=first_comment&utm_campaign=mon_ragi_java_winter 🐐 In Hyderabad? Goat with bone from ₹299, never frozen, at your door in 60–90 min: send MUTTON on WhatsApp 9704518572. 📱 Better prices on the Pure Organic Zone app.",
+ "pinterest_text": "Ragi java recipe Telugu style in 7 minutes 🥣 2 tsp sprouted ragi, almond & dates mix + 1 cup water or milk, low flame 5–7 min, banana on top. Ragi: 364 mg calcium per 100 g (IFCT 2017)\n👉 TummyFriendly Foods Sprouted Ragi, Almond & Dates Porridge Mix, 200 g ₹299, delivered all over India\n🛒 https://pureorganiczone.com/product/organic-sprouted-ragi-almond-dates-porridge-mix-becEcU\n📱 Order on our website or the Pure Organic Zone app.\n#RagiJava #RagiPorridge #HealthyBreakfast #Millets",
+ "viral_ref": "Own: 3 Dec ragi java (1,216 IG reach, top of its week) + 22 Dec putnala podi annam (1,085 IG, price-first line 1 + ammamma line). Daily task: run the usual viral check (vidIQ outlier search 'ragi java' / 'ragi malt') before building.",
+ "audience": "Pan-India parents and working adults wanting a warm millet breakfast in winter, searching 'ragi java recipe', 'ragi porridge'; Hyderabad goat buyers (WhatsApp line)",
+ "dm_note": "No 'DM us' line: MyChatBot plan blank since 21 Dec and an Instagram DM on 23 Dec got no auto-reply. If the owner renews the plan, the daily task may add '📩 DM us WELLNESS and we will send you the link instantly' beside the WhatsApp ask."
+}
