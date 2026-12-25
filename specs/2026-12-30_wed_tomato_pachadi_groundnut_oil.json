@@ -1,0 +1,55 @@
+{
+  "note": "Written by Growth Watch 25 Dec 17:15 (no spec existed for Wed 30 Dec). Decided, not held: Learnings 21 Dec Change 2 (weekday 19:00 = cheap Telugu veg dish, dish-first 'recipe Telugu style' title, judged on YouTube + IG saves at 72 h) + Change 3 (pan-India lead from a small vendor). Evidence 25 Dec 17:10: YouTube Wed 23 sorakaya sambar 384 views at ~46 h (2nd-best weekday Short after palakura) vs podi 117: everyday veg dishes own YouTube. Lead = Rahasya Organics 'Organic Cold Pressed Groundnut Oil' (our listing title; page 200, product2 closed=false, ₹397.14 / ₹1,985.71 variants; vendor 8 orders, 3 of its 7 products never ordered) - a small vendor that has never led a Reel. Size is not stated on the page data, so the Reel gives the price only ('from ₹397'), never a litre size. Own Hyderabad shop still off the site, so pan-India lead only. No health claims; 'wood-pressed' / 'vitamin E' wording from the page is NOT used (vendor claim, not confirmed).",
+  "format": "story",
+  "reel_format": "recipe",
+  "date": "2026-12-30",
+  "post_time": "19:00",
+  "ig_type": "REEL",
+  "title": "Tomato pachadi recipe Telugu style: tomato chutney in 10 minutes with groundnut oil",
+  "product": "Organic Cold Pressed Groundnut Oil by Rahasya Organics, from ₹397.14",
+  "product_url": "https://pureorganiczone.com/product/groundnut-oil-15-ltr-8h4Ick",
+  "addon_url": "https://pureorganiczone.com/product/jaggery-block-GsLKE0",
+  "addon_url_2": "https://pureorganiczone.com/product/sea-salt-Qh04X5",
+  "story_clips": [
+    {
+      "en": "Tomato pachadi in 10 minutes",
+      "te": "టమాటా పచ్చడి ఇలా చేయండి",
+      "start": 0.0,
+      "heygen_prompt": "Payoff first. Photorealistic vertical close-up, Telugu home kitchen: a woman's hand pours a sizzling tadka of mustard seeds, dry red chilli and curry leaves in groundnut oil over a bowl of coarse red tomato pachadi next to hot white rice on a steel plate, steam rising, warm light, fast push-in; face not in frame. No text, logos, labels or packets."
+    },
+    {
+      "en": "Fry tomatoes, chillies, garlic in groundnut oil",
+      "te": "వేరుశెనగ నూనెలో టమాటాలు వేయించండి",
+      "start": 0.0,
+      "heygen_prompt": "Top-down photorealistic close-up: a woman's hand stirs chopped red tomatoes, green chillies and garlic cloves softening in golden oil in an iron kadai, then tips them into a stone grinder (rubbu rolu). No text, logos or packets."
+    },
+    {
+      "en": "Delivered all over India",
+      "te": "దేశమంతా డెలివరీ",
+      "start": 0.0,
+      "pitch": true
+    }
+  ],
+  "reuse_clips": {
+    "why": "HeyGen premium credits reset 30 Dec (the build day), but prefer reuse first: the 22 Dec podi annam stone-mortar clip (48b542da, from 4 s) fits scene 2's grinding beat; the 23 Dec sambar tadka-pan clip (4e6a19ba 5-8 s) fits the pitch or scene 1 if no tomato is needed in frame. Generate scene 1 only if no clean reuse exists."
+  },
+  "end_clip": "store end segment cut from the 17 Dec pongal Reel (resource2.heygen.ai store clip is 403), as on 22-24 Dec",
+  "voice_id": "080227efd3874821a1328e1b5ff1620f",
+  "voiceover_lang": "en",
+  "voiceover": "Tomato pachadi, ready in ten minutes. [pause] Fry tomatoes, green chillies and garlic in groundnut oil, add tamarind, salt and a pinch of jaggery, then grind it coarse and pour a hot tadka on top. [pause] Pure Organic Zone brings cold pressed groundnut oil from Rahasya Organics, delivered all over India. Order on our website, or download the Pure Organic Zone app on the App Store or Google Play for better prices, and subscribe daily, weekly or monthly.",
+  "caption": "Tomato pachadi in 10 minutes: cold-pressed groundnut oil from ₹397, delivered all over India 🍅🫙 టమాటా పచ్చడి ఇలా చేయండి\n💬 Tomato pachadi: with hot rice and ghee, or with dosa? 👇\n\n📲 Want the link? WhatsApp \"OIL\" to 9704518572 https://wa.me/919704518572: a real person sends it and confirms your order.\n\nIn Telugu homes, ammamma roasted the tomatoes in groundnut oil and ground the pachadi on the stone, and one spoon on hot rice was a whole meal.\n\n🥄 Recipe · Save this recipe 👇\n1. 2 tbsp groundnut oil: fry 4 chopped tomatoes, 4 green chillies and 4 garlic cloves till soft\n2. Add a small piece of tamarind, ½ tsp turmeric, salt and a pinch of jaggery; cool\n3. Grind coarse with a handful of coriander\n4. Tadka in 1 tbsp groundnut oil: mustard seeds, cumin, dry red chilli, curry leaves, a pinch of hing; pour over\n\n🫙 Organic Cold Pressed Groundnut Oil by Rahasya Organics, from ₹397.14\n🛒 https://pureorganiczone.com/product/groundnut-oil-15-ltr-8h4Ick?utm_source=instagram&utm_medium=reel&utm_campaign=wed_tomato_pachadi_groundnut_oil (on Instagram: link in bio)\n➕ Goes well with: Jaggery Block by Zaruree, ₹108 https://pureorganiczone.com/product/jaggery-block-GsLKE0\n📱 Better prices on the Pure Organic Zone app (App Store & Google Play). Subscribe daily, weekly or monthly.\n🐐 In Hyderabad? Goat with bone from ₹299, never frozen, cut fresh every day: WhatsApp \"MUTTON\" to 9704518572\n\nSend this to the friend who can't eat rice without a pachadi 🍚\n\n#TomatoPachadi #TeluguRecipes #GroundnutOil #Hyderabad #PureOrganicZone",
+  "first_comment": "📲 Want the link? WhatsApp \"OIL\" to 9704518572 https://wa.me/919704518572: a real person sends it and confirms your order. 🫙 Organic Cold Pressed Groundnut Oil by Rahasya Organics from ₹397.14, delivered all over India https://pureorganiczone.com/product/groundnut-oil-15-ltr-8h4Ick?utm_source=instagram&utm_medium=first_comment&utm_campaign=wed_tomato_pachadi_groundnut_oil 🟤 Jaggery Block by Zaruree ₹108 for the pinch in the pachadi https://pureorganiczone.com/product/jaggery-block-GsLKE0 🧂 Sea Salt by YB Natural Products ₹46.66 https://pureorganiczone.com/product/sea-salt-Qh04X5 📱 Pure Organic Zone app: better prices, subscribe daily, weekly or monthly.",
+  "pinterest_text": "Tomato pachadi recipe Telugu style in 10 minutes 🍅 Tomatoes, green chillies and garlic fried in groundnut oil, tamarind, a pinch of jaggery, ground coarse with a hot tadka.\n👉 Organic Cold Pressed Groundnut Oil by Rahasya Organics, from ₹397.14, delivered all over India\n🛒 https://pureorganiczone.com/product/groundnut-oil-15-ltr-8h4Ick\n📱 Order on our website or the Pure Organic Zone app.\n#TomatoPachadi #TomatoChutney #TeluguRecipes #GroundnutOil",
+  "youtube_tags": [
+    "tomato pachadi",
+    "tomato chutney recipe",
+    "tomato pachadi recipe Telugu style",
+    "andhra tomato chutney",
+    "groundnut oil cooking",
+    "Telugu pachadi"
+  ],
+  "viral_ref": "Own: 23 Dec sorakaya sambar (YouTube 384 at ~46 h, IG 177 / 3 saves) and 16 Dec palakura pappu (YouTube 1,104): everyday Telugu veg dish + dish-first title. Daily task: run the usual vidIQ outlier search ('tomato pachadi', 'tomato chutney Telugu') before building.",
+  "audience": "Pan-India Telugu home cooks searching 'tomato pachadi recipe' / 'tomato chutney'; Hyderabad goat buyers (WhatsApp line)",
+  "dm_note": "WhatsApp 'OIL' ask (OIL is in the assistant's keyword list, but the MyChatBot plan is blank since 21 Dec, so no 'DM us' line). If the owner renews the plan, the daily task may add '📩 DM us OIL and we will send you the link instantly'.",
+  "claims_check": "No cure/treat/prevent, no 'healthy fat', 'vitamin E' or 'wood-pressed' wording; no nutrient numbers; product named by its listing title; 'never frozen, cut fresh every day' only on the goat line (owner confirmed 4 Nov)."
+}
