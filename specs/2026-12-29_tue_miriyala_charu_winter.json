@@ -1,0 +1,55 @@
+{
+  "note": "Written by Growth Watch 25 Dec 11:15 (no spec existed for Tue 29 Dec). Decided, not held: Learnings 21 Dec Change 2 (weekday 19:00 = cheap Telugu veg/breakfast dish, dish-first 'recipe Telugu style' title, judged on YouTube + IG saves at 72 h) + Change 3 (pan-India lead = a small vendor that sells unprompted). Meghalaya Black Pepper Corn by GreeNE Origins is our #3 product by orders (17; 2nd-highest outside Milletio bars), open (product2 JSON closed=false, 200, ₹138.61 / 80 g) and has never led a Reel; it was only an add-on line, which is why it sold 0 under the pepper fry. Own Hyderabad shop pages still 404, so a pan-India lead is the only buyable weekday product. Winter angle from the Dec cold spell (Siasat 21-22 Dec). No health claims: no 'for cold/cough/immunity' wording anywhere; no nutrient numbers (pepper is not in insights/nutrition_facts.csv).",
+  "format": "story",
+  "reel_format": "recipe",
+  "date": "2026-12-29",
+  "post_time": "19:00",
+  "ig_type": "REEL",
+  "title": "Miriyala charu recipe Telugu style: pepper rasam in 15 minutes, winter comfort",
+  "product": "Meghalaya Black Pepper Corn by GreeNE Origins, 80 g ₹138.61 (MRP ₹150)",
+  "product_url": "https://pureorganiczone.com/product/black-pepper-corn-from-meghalaya-4TOGdV",
+  "addon_url": "https://pureorganiczone.com/product/ing-makhir-ginger-powder-Kwqwzp",
+  "addon_url_2": "https://pureorganiczone.com/product/putnala-karam-podi-XSBRfX",
+  "story_clips": [
+    {
+      "en": "Miriyala charu in 15 minutes",
+      "te": "మిరియాల చారు ఇలా చేయండి",
+      "start": 0.0,
+      "heygen_prompt": "Payoff first. Photorealistic vertical close-up, Telugu home kitchen at night: a woman's hand pours a sizzling ghee tadka of mustard seeds, dry red chilli and curry leaves into a steel pot of thin reddish-brown pepper rasam, steam rising, warm light, fast push-in; face not in frame. No text, logos, labels or packets."
+    },
+    {
+      "en": "Crush pepper, cumin, garlic fresh",
+      "te": "మిరియాలు, జీలకర్ర, వెల్లుల్లి దంచండి",
+      "start": 0.0,
+      "heygen_prompt": "Top-down photorealistic close-up: a woman's hands pound whole black peppercorns, cumin and garlic in a stone mortar (rolu) on a kitchen floor mat, then tip the coarse mix into bubbling tamarind-tomato water in a steel pot. No text, logos or packets."
+    },
+    {
+      "en": "Delivered all over India",
+      "te": "దేశమంతా డెలివరీ",
+      "start": 0.0,
+      "pitch": true
+    }
+  ],
+  "reuse_clips": {
+    "why": "HeyGen premium credits were 13 on 25 Dec (reset 30 Dec, i.e. after this Reel). Prefer reuse: the 22 Dec podi annam stone-mortar pounding clip (48b542da, from 4 s) fits scene 2; the 9 Dec natu kodi charu Reel may have a rasam-pot or tadka shot for scene 1 (check it has no chicken in frame). Only generate scene 1 if no clean reuse exists."
+  },
+  "end_clip": "store end segment cut from the 17 Dec pongal Reel (resource2.heygen.ai store clip is 403), as on 22-24 Dec",
+  "voice_id": "080227efd3874821a1328e1b5ff1620f",
+  "voiceover_lang": "en",
+  "voiceover": "Miriyala charu, ready in fifteen minutes. [pause] Tamarind water, one tomato, and black pepper, cumin and garlic crushed fresh in the mortar. Boil eight minutes, then a ghee tadka with curry leaves. [pause] Pure Organic Zone brings whole Meghalaya black pepper from GreeNE Origins, delivered all over India. Order on our website, or download the Pure Organic Zone app on the App Store or Google Play for better prices, and subscribe daily, weekly or monthly.",
+  "caption": "Miriyala charu in 15 minutes: Meghalaya black pepper 80 g ₹138.61, delivered all over India 🌶️🍲 మిరియాల చారు ఇలా చేయండి\n💬 Miriyala charu: with hot rice and ghee, or straight from a cup? 👇\n\n📲 Want the link? WhatsApp \"PEPPER\" to 9704518572 https://wa.me/919704518572: a real person sends it and confirms your order.\n\nOn cold December nights in Telugu homes, ammamma crushed fresh pepper and cumin in the stone mortar and the whole house smelled of charu.\n\n🥄 Recipe · Save this recipe 👇\n1. Soak a small lemon-size ball of tamarind in 2 cups warm water, squeeze the juice\n2. Crush 1 tsp black pepper, 1 tsp cumin and 4 garlic cloves coarsely\n3. Boil the tamarind water with 1 chopped tomato, turmeric, salt and the crushed mix for 8 minutes\n4. Tadka: ghee or oil, mustard seeds, dry red chilli, curry leaves, a pinch of hing; pour in, cover, rest 2 minutes\n5. Top with coriander, serve hot with rice\n\n🌶️ Whole Meghalaya black pepper by GreeNE Origins: crush it fresh just before it goes in\n👉 Meghalaya Black Pepper Corn 80 g ₹138.61\n🛒 https://pureorganiczone.com/product/black-pepper-corn-from-meghalaya-4TOGdV?utm_source=instagram&utm_medium=reel&utm_campaign=tue_miriyala_charu_winter (on Instagram: link in bio)\n➕ Goes well with: Ing Makhir Organic Ginger Powder by GreeNE Origins, ₹137.68 https://pureorganiczone.com/product/ing-makhir-ginger-powder-Kwqwzp\n📱 Better prices on the Pure Organic Zone app (App Store & Google Play). Subscribe daily, weekly or monthly.\n🐐 In Hyderabad? Goat with bone from ₹299, never frozen, cut fresh every day: WhatsApp \"MUTTON\" to 9704518572\n\nSend this to the friend who drinks charu like soup 🥣\n\n#MiriyalaCharu #PepperRasam #TeluguRecipes #Hyderabad #PureOrganicZone",
+  "first_comment": "📲 Want the link? WhatsApp \"PEPPER\" to 9704518572 https://wa.me/919704518572: a real person sends it and confirms your order. 🌶️ Meghalaya Black Pepper Corn by GreeNE Origins, 80 g ₹138.61, delivered all over India https://pureorganiczone.com/product/black-pepper-corn-from-meghalaya-4TOGdV?utm_source=instagram&utm_medium=first_comment&utm_campaign=tue_miriyala_charu_winter 🫚 Ing Makhir Organic Ginger Powder ₹137.68 https://pureorganiczone.com/product/ing-makhir-ginger-powder-Kwqwzp 🌶️ Putnala Karam Podi by ANIKA ₹60 for the rice on the side https://pureorganiczone.com/product/putnala-karam-podi-XSBRfX 📱 Pure Organic Zone app: better prices, subscribe daily, weekly or monthly.",
+  "pinterest_text": "Miriyala charu (pepper rasam) recipe Telugu style in 15 minutes 🍲 Tamarind water, tomato, freshly crushed black pepper, cumin and garlic, ghee tadka with curry leaves.\n👉 Meghalaya Black Pepper Corn by GreeNE Origins, 80 g ₹138.61, delivered all over India\n🛒 https://pureorganiczone.com/product/black-pepper-corn-from-meghalaya-4TOGdV\n📱 Order on our website or the Pure Organic Zone app.\n#PepperRasam #MiriyalaCharu #TeluguRecipes #WinterRecipes",
+  "youtube_tags": [
+    "miriyala charu",
+    "pepper rasam recipe",
+    "rasam recipe Telugu style",
+    "miriyala rasam",
+    "winter recipes Telugu",
+    "black pepper rasam"
+  ],
+  "viral_ref": "Own: 22 Dec putnala podi annam (1,085 IG, price-first line 1 + ammamma line + stone mortar shot) and 16 Dec palakura pappu (YouTube 1,104, dish-first title). Daily task: run the usual vidIQ outlier search ('miriyala rasam', 'pepper rasam') before building.",
+  "audience": "Pan-India Telugu home cooks and working adults searching 'pepper rasam recipe', 'miriyala charu' in the cold week; Hyderabad goat buyers (WhatsApp line)",
+  "dm_note": "WhatsApp 'PEPPER' ask (PEPPER is in the assistant's keyword list, but the MyChatBot plan is blank since 21 Dec, so no 'DM us' line). If the owner renews the plan, the daily task may add '📩 DM us PEPPER and we will send you the link instantly'.",
+  "claims_check": "No cure/treat/prevent or immunity/cold wording; no nutrient numbers; 'never frozen, cut fresh every day' only on the goat line (owner confirmed 4 Nov)."
+}
