@@ -364,3 +364,6 @@ date,chat_id,channel,type,product,summary,outcome
 2026-12-25,-,all,none,-,"5 PM: no new chats since 11:15; the 08:13 Instagram 'Hi' (2951675) read the 11:15 follow-up (read 11:45 IST) but has not replied; plan still blank (ends_at 21 Dec), 571 replies",no follow-ups (nobody new eligible; 7-day limit for 2951675); owner already told about plan 21 Dec
 2026-12-25,-,all,none,-,"8 PM: no chats since 11:15 (list_chats after 17:10 IST empty); plan still blank (ends_at 21 Dec), 571 replies",no follow-ups (nobody eligible); owner already told about plan 21 Dec
 2026-12-25,-,web,own_reviews,-,8 PM: web search finds no public reviews of us (only our own blog pages); no readable Reel comments (Metricool IG/FB rows empty),no 1-2 star reviews; no alert
+2026-12-26,2978353,Instagram,vendor,-,delivery/courier company pitching pan-India shipping and COD services,"no follow-up (vendor/service pitch, not a buyer); no reply sent"
+2026-12-26,2367598,Instagram,spam,-,"repeat sharer of unrelated trending posts, no question",no follow-up (spam)
+2026-12-26,-,web,own_reviews,-,"11 AM: Trustpilot 0, app 0 ratings (AppGoblin), no other public reviews of us found; no readable Reel comments (Metricool IG/FB rows empty)",no 1-2 star reviews; no alert
