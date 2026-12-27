@@ -21,9 +21,15 @@
   "story_clips": [
     {
       "heygen_prompt": "Photorealistic documentary-style vertical shot, shot on a 35 mm lens, Sunday late morning in a rural Telangana village courtyard: extreme close-up of a large black clay pot of thick red goat mutton curry simmering on a wood-fire chulha, an Indian woman's hand in a cotton saree sleeve lifts a steel ladle holding a tender bone-in mutton piece, steam rising, curry dripping back into the pot, then the camera pulls back to show the big pot and the whitewashed mud wall. Hands only, no face. Warm natural daylight, slight handheld camera, shallow depth of field. No text, no logos, no plastic-looking skin, no extra fingers.",
-      "en": "Last Sunday of the year: mutton curry, with bone",
+      "en": "Last Sunday of 2026: mutton kura",
       "te": "ఆదివారం మటన్ కూర ఇలా చేయండి",
       "start": 2.0
+    },
+    {
+      "heygen_prompt": "(reused raw clip c1457c7a, 29 Nov jonna rotte Reel: grandmother at a wood-fire chulha in a village courtyard)",
+      "en": "Ammamma lit the fire early",
+      "te": "అమ్మమ్మ పొద్దున్నే పొయ్యి వెలిగించేది",
+      "start": 3.0
     },
     {
       "heygen_prompt": "Photorealistic documentary-style vertical shot, shot on a 35 mm lens, Sunday lunchtime in a rural Telangana village courtyard with a tiled roof: an Indian grandmother in a faded cotton saree serves mutton curry with bone pieces from a clay pot onto banana leaves with steaming white rice for a family of three generations sitting in a row on a palm mat; close-up of curry poured over rice. Medium shot, faces not in close-up, nobody chewing or talking to camera, the food in sharp focus. Warm natural daylight, slow pan, shallow depth of field. No text, no logos, no plastic-looking skin, no extra fingers.",
@@ -69,7 +75,23 @@
   "viral_ref": "To be filled by the daily task's viral check on 27 Dec (keep: payoff-first ladle lift of a bone-in piece in frame 1 + Telugu 'ila cheyandi' dish name on screen, as Sun 13 vepudu 1,316 IG reach).",
   "reuse_clips": {
     "why": "HeyGen credits reset 30 Dec; a new 8 s clip costs 41-53. Reuse the raw clips of the 22 Nov 'village_sunday_mutton_with_bone' Reel (ladle lift from the clay pot; grandmother serving three generations on banana leaves; find them in HeyGen with lookup_videos/list_projects around 21-22 Nov) and optionally the 29 Nov jonna rotte chulha clip. Open on a different second of the ladle lift than 22 Nov (from ~2 s) and add the goat farm pitch clip, so it is a new edit, not a repost. 0 credits.",
-    "clips": []
+    "clips": [
+      {
+        "heygen_video_id": "457cea7538ac4514bcaaf277c19037ce",
+        "shows": "22 Nov: ladle lifts a bone-in mutton piece from a clay pot, pot on wood fire at the end",
+        "used_from": 2.0
+      },
+      {
+        "heygen_video_id": "c1457c7aa62045cbaedd3f933d4c496c",
+        "shows": "29 Nov: grandmother patting rotte at a wood-fire chulha",
+        "used_from": 3.0
+      },
+      {
+        "heygen_video_id": "c9410eaf7eee425e81739455dd8a2158",
+        "shows": "22 Nov: woman serving mutton curry on banana leaves to a family of three generations, close-up on rice",
+        "used_from": 0.0
+      }
+    ]
   },
   "shop_closed_fallback": "While own product pages 302 (18 Dec), use caption / first_comment / pinterest_text / voiceover (WhatsApp). If https://pureorganiczone.com/product/goat-meat-with-bonewithout-bone-1kg-Seppf1 returns 200 with 'Add to cart' on 27 Dec, use the *_if_shop_open fields and pin the goat page; else pinLink https://pureorganiczone.com/ .",
   "caption_before_growth_watch_25dec_8am": "Mutton shop near me in Hyderabad? Goat curry cut from ₹299, never frozen: last Sunday of the year, village mutton curry with bone 🐐🍲 ఆదివారం మటన్ కూర ఇలా చేయండి\n\n💬 Last Sunday of 2026: mutton kura with hot rice and ghee, or with chapati? 👇\n\nIn Telangana villages, Ammamma cooked the goat slow in one clay pot till the meat came off the bone, and served the whole family on banana leaves.\n\nGoat meat from our own goat farms, at your door in Hyderabad in 60–90 minutes. Never frozen, cut fresh every day.\n📊 Per 100 g raw goat meat: protein 20.6 g, iron 2.8 mg, vitamin B12 1.1 µg (USDA)\n👉 Goat curry cut with bone from ₹299\n🛒 Order on WhatsApp, a real person confirms your order: https://wa.me/919704518572 (on Instagram: WhatsApp 9704518572)\n🥩 Prefer no bones? Goat boneless from ₹399, never frozen\n🐑 Family pot? Sheep with bone from ₹299, never frozen\n🐓 Natu kodi too? Village country chicken ₹689 · skinless ₹689 · Sonali ₹549, never frozen\n🗓️ Monday paya? ₹448 · goat head curry cut ₹450, order today for next-day delivery\n📲 Just send \"MUTTON\" on WhatsApp 9704518572.\n📱 Pure Organic Zone app (App Store & Google Play): subscribe weekly for weekend goat.\n\nSend this to the one who cooks your family's Sunday mutton 🍲 (Kukatpally, Gachibowli, Secunderabad)\n\n#MuttonCurry #TelanganaFood #MuttonShopNearMe #Hyderabad #PureOrganicZone",
