@@ -373,3 +373,4 @@ date,chat_id,channel,type,product,summary,outcome
 2026-12-27,1306511,Instagram,spam,-,"repeat sharer of unrelated posts (4th time), no question",no follow-up (spam)
 2026-12-27,-,all,none,-,"11 AM: no chats active since 08:00 (MyChatBot list empty); plan blank, 571 replies",no follow-ups
 2026-12-27,-,web,own_reviews,-,"11 AM: Trustpilot pureorganiczone.com still 0 reviews, no other public reviews of us found; no readable Reel comments (Metricool rows empty)",no 1-2 star reviews; no alert
+2026-12-27,1262864,Instagram,spam,-,"5 PM: 1 chat since 11:15 (13:24 IST): a share of an unrelated non-food promo post with no question; the assistant did not reply (MyChatBot plan blank, 571 replies)",not a buyer; no follow-up
