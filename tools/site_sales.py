@@ -93,11 +93,15 @@ def fetch_api():
     files = sorted(glob.glob(os.path.join(OUT, "*.csv")))
     if not files:
         raise SystemExit("no products in the page and no earlier snapshot to take slugs from")
-    slugs = [r["slug"] for r in csv.DictReader(open(files[-1])) if r.get("slug")]
+    # Union of the slugs in the snapshots of the last 14 days, not only the latest one: a product page
+    # that fails once would otherwise drop out of every later snapshot (317 -> 143 tracked, 21-23 Dec 2026).
+    cutoff = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=5, minutes=30) - datetime.timedelta(days=14)).strftime("%Y-%m-%d")
+    recent = [f for f in files if os.path.basename(f)[:10] >= cutoff] or files[-1:]
+    slugs = list(dict.fromkeys(r["slug"] for f in recent for r in csv.DictReader(open(f)) if r.get("slug")))
     with ThreadPoolExecutor(8) as ex:
         got = list(ex.map(_product_api, slugs))
     out = {p["id"]: p for p in got if p}
-    print(f"(API fallback: {len(out)} of {len(slugs)} product pages from {os.path.basename(files[-1])} answered; "
+    print(f"(API fallback: {len(out)} of {len(slugs)} product pages from {len(recent)} snapshots of the last 14 days answered; "
           f"{len(slugs) - len(out)} missing/404)")
     if not out:
         raise SystemExit("API fallback found no products either")
