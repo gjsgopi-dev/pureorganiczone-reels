@@ -430,3 +430,11 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-27 11:10,-,all,,,,,,,"11 AM: Metricool still returns NO Instagram, Facebook, YouTube, LinkedIn or Pinterest Reel rows for 24-27 Dec (17th check since 24 Dec 08:15: data gap, not 0 reach); IGEV 25 Dec 43,313 (+4/-18) unchanged; Pinterest not connected"
 2026-12-27 17:10,487656085,all,8,,,,,,"5 PM: Metricool still returns NO Instagram, Facebook, YouTube, LinkedIn or Pinterest Reel rows for 24-27 Dec (18th check since 24 Dec 08:15: data gap, not 0 reach), incl. the Sun 27 kura at ~8 h; IGEV 25 Dec 43,313 (+4/-18) unchanged; Pinterest not connected"
 2026-12-27 23:10,-,all,,,,,,,"11 PM: Metricool still returns NO Instagram, Facebook or YouTube Reel rows for 24-27 Dec (20th check since 24 Dec 08:15: data gap, not 0 reach), incl. the Sun 27 kura at ~14 h; LinkedIn 24-26 Dec and IGEV 25 Dec 43,313 (+4/-18) unchanged; Pinterest not connected"
+2026-12-28 08:20,487656085,instagram,~23,382,415,1,0,0,"METRICOOL DATA BACK after 20 empty checks (24-27 Dec). Sun 27 village mutton kura IG 382 reach / 415 views at ~23 h: best weekend meat Reel since Sun 13 vepudu (Sat 19 biryani 190, Sun 20 pepper fry 174); FB 17 views; LinkedIn 5; no YouTube row yet"
+2026-12-28 08:20,486301428,instagram,~37,247,291,1,0,1,Sat 26 mutton pulusu IG 247 reach / 291 views / 1 share at ~37 h; FB 37; LinkedIn 7; no YouTube row yet
+2026-12-28 08:20,485108468,instagram,~61,203,215,1,1,0,Fri 25 sheep mutton vepudu IG 203 reach / 1 save at ~61 h; FB 102; LinkedIn 6
+2026-12-28 08:20,483588683,instagram,~85,78,95,1,1,0,Thu 24 millet dosa IG only 78 reach (lowest of the month); FB 150; LinkedIn 4
+2026-12-28 08:20,481676516,instagram,~109,846,918,1,4,0,Wed 23 sorakaya sambar IG 177 -> 846 reach / 4 saves (week's most saves); FB 250; LinkedIn 22; YouTube 384 views (1 like) unchanged
+2026-12-28 08:20,479729652,instagram,~133,1107,1220,1,1,1,"Tue 22 putnala podi annam IG 1,085 -> 1,107 (week's top); FB 143; YouTube 117"
+2026-12-28 08:20,477840345,instagram,~157,789,844,1,2,2,Mon 21 mutton dalcha IG 766 -> 789; FB 77; YouTube 41
+2026-12-28 08:20,-,instagram_followers,-,,,,,,"IGEV 26 Dec 43,292 (+1 / -20); 20-26 Dec net -133; Pinterest not connected; YouTube still no rows for 24-27 Dec Shorts"
