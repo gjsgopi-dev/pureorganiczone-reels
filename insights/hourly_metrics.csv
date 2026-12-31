@@ -463,3 +463,9 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-30 20:10,493391382,all,~1,,,,,,"8 PM: Wed 30 tomato pachadi 493391382 PUBLISHED 19:00 on IG (https://www.instagram.com/reel/DhkxFZ5yksP/), FB (https://facebook.com/reel/1214684011451863), YouTube (https://www.youtube.com/shorts/IKgyYVBB74I), LinkedIn; no rows yet at ~1 h. Metricool IG/FB Reel rows still empty for 27-30 Dec (29 Dec 11:10 values stand); YouTube kura 28 unchanged"
 2026-12-30 20:10,-,linkedin,,,,,,,"LinkedIn impressions: 29 Dec charu 11, 28 Dec ragi 13 (was 12), 27 Dec kura 6 (was 5)"
 2026-12-30 23:10,-,all,,,,,,,"11 PM: Wed 30 tomato pachadi 493391382 PUBLISHED 19:00 (no failed post); Metricool still NO IG/FB Reel rows for 27-30 Dec (incl. pachadi at ~4 h; 29 Dec 11:10 values stand: ragi java 1,090, kura 758, pulusu 271); YouTube kura 28 unchanged; LinkedIn no rows this call; IGEV 28 Dec 43,254 (+3/-22) unchanged; Pinterest not connected"
+2026-12-31 08:10,493391382,instagram,~13,75,83,1,0,0,"Wed 30 tomato pachadi IG 75 reach at ~13 h (IG rows back when IGRE01 is requested); FB 55 views; weak start (7-day IG avg of 24-29 Dec Reels ~451)"
+2026-12-31 08:10,491346163,instagram,~37,181,203,1,0,0,Tue 29 miriyala charu IG 181 at ~37 h; FB 200 views
+2026-12-31 08:10,489235837,instagram,~61,1154,1300,1,1,2,Mon 28 ragi java IG 1090 -> 1154 (1 save 2 shares); FB 237 views
+2026-12-31 08:10,487656085,instagram,~77,778,823,1,0,0,Sun 27 kura IG 758 -> 778; FB 25; YouTube 71 (YTVP06)
+2026-12-31 08:10,-,youtube,,,,,,,"YouTube rows only to 27 Dec: kura 71, pulusu 124, vepudu 52, dosa 131; ragi/charu/pachadi Shorts no row; LinkedIn charu 11, ragi 13"
+2026-12-31 08:10,-,instagram_followers,-,,,,,,"IGEV 29 Dec 43,231 (+0 / -27); 28 Dec 43,254"
