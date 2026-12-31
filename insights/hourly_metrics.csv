@@ -469,3 +469,4 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-31 08:10,487656085,instagram,~77,778,823,1,0,0,Sun 27 kura IG 758 -> 778; FB 25; YouTube 71 (YTVP06)
 2026-12-31 08:10,-,youtube,,,,,,,"YouTube rows only to 27 Dec: kura 71, pulusu 124, vepudu 52, dosa 131; ragi/charu/pachadi Shorts no row; LinkedIn charu 11, ragi 13"
 2026-12-31 08:10,-,instagram_followers,-,,,,,,"IGEV 29 Dec 43,231 (+0 / -27); 28 Dec 43,254"
+2026-12-31 11:10,-,all,,,,,,,"11 AM: IG/FB Reel rows identical to 08:10 (pachadi IG 75 / FB 55, charu 181 / 200, ragi java 1,154 / 237; IG/FB must be requested in separate calls, combined call returns 0 rows); YouTube rows only to 27 Dec (kura 71, pulusu 124); LinkedIn charu 11, ragi 13; IGEV 29 Dec 43,231 (+0/-27); Thu 31 paramannam 495450048 PENDING 19:00; Pinterest not connected; no new rows"
