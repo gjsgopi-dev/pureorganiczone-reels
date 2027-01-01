@@ -474,3 +474,10 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2026-12-31 17:10,-,linkedin,,,,,,,"LinkedIn impressions: 30 Dec pachadi 11 (new row), 29 Dec charu 11, 28 Dec ragi 13"
 2026-12-31 20:10,-,all,,,,,,,"8 PM: Thu 31 paramannam 495450048 PUBLISHED 19:00 on IG (https://www.instagram.com/reel/DhnV27lBKxS/), FB (https://facebook.com/reel/2246845682578891), YouTube (https://www.youtube.com/shorts/qlbNlvoc0So), LinkedIn; no metric rows yet at ~1 h; all other IG/FB/LinkedIn rows identical to 17:10 (skipped); YouTube no rows 28-31 Dec; IGEV 29 Dec 43,231 unchanged; Pinterest not connected"
 2026-12-31 23:10,-,all,,,,,,,"11 PM: IG/FB/LinkedIn rows identical to 20:10 (pachadi IG 75 / FB 55, charu 181 / 200, ragi java 1,154 / 237; LinkedIn pachadi 11, charu 11, ragi 13); Thu 31 paramannam 495450048 PUBLISHED 19:00 on IG/FB/YouTube/LinkedIn, no metric row yet at ~4 h; YouTube no rows 28-31 Dec; IGEV 29 Dec 43,231 unchanged; Pinterest not connected"
+2027-01-01 08:10,495450048,instagram,~13,21,23,1,0,0,Thu 31 bellam paramannam IG 21 reach at ~13 h (weakest start in weeks; NYE night slot); FB 94 views
+2027-01-01 08:10,493391382,instagram,~37,151,166,1,1,0,Wed 30 tomato pachadi IG 75 -> 151; FB 86 views; 0 shares
+2027-01-01 08:10,491346163,instagram,~61,189,211,1,0,0,Tue 29 miriyala charu IG 181 -> 189; FB 203 views; YouTube 62
+2027-01-01 08:10,489235837,instagram,~85,1158,1303,1,1,2,"Mon 28 ragi java IG 1,154 -> 1,158; FB 242; YouTube 1,068 views (new row, best Short in weeks)"
+2027-01-01 08:10,487656085,instagram,~101,782,829,1,0,0,Sun 27 kura IG 778 -> 782; FB 26; YouTube 57
+2027-01-01 08:10,-,youtube,,,,,,,"YouTube rows to 29 Dec: ragi java 1,068 views / 3 likes, charu 62, kura 57; pachadi + paramannam Shorts no row yet; LinkedIn + Pinterest 0 rows this call"
+2027-01-01 08:10,-,instagram_followers,-,,,,,,"IGEV 30 Dec 43,227 (+8 / -12); 29 Dec 43,231"
