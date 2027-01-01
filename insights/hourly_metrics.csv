@@ -481,3 +481,4 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2027-01-01 08:10,487656085,instagram,~101,782,829,1,0,0,Sun 27 kura IG 778 -> 782; FB 26; YouTube 57
 2027-01-01 08:10,-,youtube,,,,,,,"YouTube rows to 29 Dec: ragi java 1,068 views / 3 likes, charu 62, kura 57; pachadi + paramannam Shorts no row yet; LinkedIn + Pinterest 0 rows this call"
 2027-01-01 08:10,-,instagram_followers,-,,,,,,"IGEV 30 Dec 43,227 (+8 / -12); 29 Dec 43,231"
+2027-01-01 11:10,497198973,all,~2,,,,,,"11 AM: Fri 1 natu kodi kura 497198973 PUBLISHED 09:00 on IG (https://www.instagram.com/reel/Dho2At1BtxG/), FB (https://facebook.com/reel/1802545510841386), LinkedIn; YOUTUBE FAILED (Metricool: YouTube API 'Video Uploads per day' quota exceeded); no metric rows yet at ~2 h. All other IG/FB/YouTube rows identical to 08:10 (paramannam IG 21 / FB 94, pachadi 151 / 86, charu 189 / 203, YouTube charu 62); LinkedIn/Pinterest 0 rows; IGEV 30 Dec 43,227 (+8/-12) unchanged"
