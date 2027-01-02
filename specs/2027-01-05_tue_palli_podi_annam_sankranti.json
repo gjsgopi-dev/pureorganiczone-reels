@@ -1,0 +1,68 @@
+{
+ "note": "Written by Growth Watch 2 Jan 17:10 (no spec existed for Tue 5 Jan). Decided, not held: copy the two best weekday Reels, podi annam (Tue 22 Dec, IG 1,107: cheap ₹60 price-first line 1, payoff-first podi on hot rice) and ragi java (Mon 28 Dec, IG 1,158 / YouTube 1,068: one sourced nutrient card, one add-on, WhatsApp keyword). Lead: Shengdana (Peanut) Chutney by Shevades ₹37 (page 200, product2 closed=false, out_of_stock=false, stock 100, MRP ₹50, 2 orders; Shevades, a small vendor, has only ever been a masala add-on line and never led a Reel). ₹37 is the cheapest lead we have had, following 'cheap price-first line 1 gives the most reach' (Learnings 28 Dec Change 2). ONE add-on = A2 Bilona Cow Ghee combo ₹999 (the only product with a fresh site sale; podi annam is eaten with ghee). Sankranti travel line (TGSRTC rush 8-14 Jan, https://telanganatoday.com/tgsrtc-to-operate-7-308-special-buses-for-sankranti-2027); Sankranti mutton line only in the first comment. Protein number only from insights/nutrition_facts.csv (USDA 16087, raw peanuts 25.8 g/100 g), stated as peanuts, not as the chutney powder. Build with 0 new HeyGen video credits from the 22 Dec podi annam raw clips.",
+ "format": "story",
+ "reel_format": "recipe",
+ "date": "2027-01-05",
+ "post_time": "19:00",
+ "ig_type": "REEL",
+ "title": "Palli podi annam recipe Telugu style: peanut podi rice in 5 minutes, delivered all over India",
+ "product": "Shengdana (Peanut) Chutney by Shevades Products ₹37 (delivered all over India)",
+ "product_url": "https://pureorganiczone.com/product/shengdanapeanutchutney-8oBuvo",
+ "addon_url": "https://pureorganiczone.com/product/combo-a2-bilona-cow-ghee-QzAFyM",
+ "story_clips": [
+  {
+   "en": "Palli podi annam in 5 minutes",
+   "te": "పల్లీ పొడి అన్నం ఇలా చేయండి",
+   "start": 4.0,
+   "heygen_prompt": "ONLY if no reuse clip fits: photorealistic vertical close-up, 35 mm lens: a mound of steaming white rice on a banana leaf; from the first frame a woman's hand sprinkles coarse brown peanut podi over it and a spoon of golden ghee melts on top. Natural daylight, face not in frame. No text, logos, labels or packets, no extra fingers."
+  },
+  {
+   "en": "Hot rice, ghee, peanut podi",
+   "te": "వేడి అన్నం, నెయ్యి, పల్లీ పొడి",
+   "start": 4.0,
+   "nutrition_card": {
+    "title": "Peanuts, per 100 g",
+    "rows": [
+     [
+      "Protein",
+      "25.8 g",
+      "helps build and keep muscle"
+     ]
+    ],
+    "note": "Source: USDA FoodData Central 16087. Contains peanuts."
+   }
+  }
+ ],
+ "reuse_clips": {
+  "why": "0 new HeyGen video credits: reuse the 22 Dec podi annam raw clips. OPEN on podi landing on hot rice (payoff first, 0-2 s), crop in to the banana leaf; the podi in those clips is red putnala podi, so keep shots short and close, and say 'peanut podi' only over the rice shot, never claim the colour.",
+  "clips": [
+   {
+    "heygen_video_id": "812b59694c7a4e11a126f2ee6f1ff219",
+    "shows": "podi lands on rice on a banana leaf from about 4 s, oil/ghee poured at about 7 s"
+   },
+   {
+    "heygen_video_id": "48b542dab8914daab32c8f0f959f1d4b",
+    "shows": "roasting in a pan on a wood fire (0-3 s), stone mortar pounding (4 s on)"
+   }
+  ],
+  "end": "store end segment cut from the 17 Dec pongal Reel (resource2 store clip is 403)"
+ },
+ "end_clip": "https://resource2.heygen.ai/video/1c1b805c3a7d44cfabe28ec83637cc10/original.mp4",
+ "voice_id": "080227efd3874821a1328e1b5ff1620f",
+ "voiceover_lang": "en",
+ "voiceover": "Palli podi annam, ready in five minutes. [pause] Take a cup of hot rice, add a spoon of ghee and two spoons of peanut chutney powder, and mix it with your hand. Peanuts have 25.8 grams of protein per 100 grams. [pause] Pure Organic Zone brings this peanut chutney from Shevades for just 37 rupees, delivered all over India. Order on our website, or download the Pure Organic Zone app on the App Store or Google Play for better prices, and subscribe daily, weekly or monthly.",
+ "caption": "Palli podi annam in 5 minutes: peanut chutney powder ₹37, delivered all over India 🥜🍚 పల్లీ పొడి అన్నం ఇలా చేయండి\n💬 Palli podi: with hot rice and ghee, or with idli? 👇\n📲 Want the link? WhatsApp \"PODI\" to 9704518572 https://wa.me/919704518572, a real person replies and confirms your order\n\nIn Telugu homes, when the bus for the village left early, ammamma packed hot rice with palli podi and ghee, and it tasted best at the first stop.\n\n🥄 Recipe · Save this recipe 👇\n1. Take a cup of hot rice\n2. Add 1 tsp ghee and 1–2 tbsp peanut chutney powder\n3. Mix well with your hand; eat with a raw onion slice or curd\n\n📊 Peanuts per 100 g: protein 25.8 g (helps build and keep muscle) (USDA FoodData Central)\n⚠️ Contains peanuts.\n\n👉 Shengdana (Peanut) Chutney by Shevades, ₹37\n🛒 https://pureorganiczone.com/product/shengdanapeanutchutney-8oBuvo?utm_source=instagram&utm_medium=reel&utm_campaign=tue_palli_podi_annam_sankranti (link in bio on Instagram)\n➕ For the hot rice: Combo - A2 Bilona Cow Ghee ₹999 https://pureorganiczone.com/product/combo-a2-bilona-cow-ghee-QzAFyM?utm_source=instagram&utm_medium=reel&utm_campaign=tue_palli_podi_annam_sankranti\n📱 Better prices on the Pure Organic Zone app (App Store & Google Play). Subscribe daily, weekly or monthly.\n\n🚌 Going home for Sankranti? Send this to the one who packs the food for the journey 🥜\n\n#PodiAnnam #PalliPodi #TeluguRecipes #Sankranti #PureOrganicZone",
+ "first_comment": "📲 Want the link? WhatsApp \"PODI\" to 9704518572 https://wa.me/919704518572: a real person sends it and confirms your order. 🥜 Shengdana (Peanut) Chutney by Shevades, ₹37, delivered all over India https://pureorganiczone.com/product/shengdanapeanutchutney-8oBuvo?utm_source=instagram&utm_medium=first_comment&utm_campaign=tue_palli_podi_annam_sankranti 🐐 In Hyderabad? Order your Sankranti mutton before the 8 Jan rush: goat with bone from ₹299, never frozen, cut fresh every day, at your door in 60–90 min, WhatsApp MUTTON 9704518572. 📱 Better prices on the Pure Organic Zone app.",
+ "pinterest_text": "Palli podi annam recipe Telugu style: peanut podi rice in 5 minutes 🥜 Hot rice + 1 tsp ghee + 1–2 tbsp peanut chutney powder, mix. Peanuts: 25.8 g protein per 100 g (USDA). Contains peanuts.\n👉 Shengdana (Peanut) Chutney by Shevades, ₹37, delivered all over India\n🛒 https://pureorganiczone.com/product/shengdanapeanutchutney-8oBuvo\n📱 Order on our website or the Pure Organic Zone app.\n#PodiAnnam #PalliPodi #TeluguRecipes #Sankranti",
+ "youtube_tags": [
+  "palli podi annam",
+  "peanut podi rice",
+  "podi annam recipe",
+  "peanut chutney powder",
+  "Telugu travel food Sankranti",
+  "palli podi Telugu style"
+ ],
+ "viral_ref": "Daily task: run the viral check for Telugu podi annam / peanut podi rice Reels (payoff-first: podi and ghee land on hot rice in frame 1, dish + time on screen).",
+ "audience": "Pan-India Telugu families and students/workers travelling home for Sankranti 8-14 Jan; budget shoppers (₹37 lead); Hyderabad viewers for the Sankranti mutton line in the first comment",
+ "claims_check": "Protein 25.8 g/100 g is raw peanuts (USDA 16087, insights/nutrition_facts.csv), said as 'peanuts', not the chutney powder; 'Contains peanuts' on the card, caption and pin (allergen); no cure/prevent or weight claims; meat claims (never frozen, cut fresh every day, 60–90 min) only in the first-comment meat line; no competitor or event names; no discount; weight not stated (page shows no size, price ₹37)."
+}
