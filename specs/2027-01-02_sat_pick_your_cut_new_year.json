@@ -18,18 +18,27 @@
   },
   {
    "heygen_prompt": "Photorealistic top-down shots, 35 mm lens, real Indian kitchen: a clay pot of mutton pulusu, a handi of mutton biryani, a black iron kadai of boneless mutton fry, a pan of keema; a woman's hands serve each onto a steel plate with rice and chapati. Warm natural light, quick cuts feel. No text, no logos, no plastic-looking skin, no extra fingers.",
-   "en": "With bone for pulusu and biryani, boneless for fry",
-   "te": "ఈ రోజే ఆర్డర్ చేయండి",
+   "en": "With bone for curry, boneless for fry",
+   "te": "ఎముకతో కూరకు, బోన్‌లెస్ ఫ్రైకి",
    "start": 0.0
   }
  ],
  "reuse_clips": {
   "why": "HeyGen credits reset 30 Dec but keep them for the week: build at 0 credits from the raw clips of the Fri 11 Dec pick_your_cut Reel (log.csv row fri_pick_your_cut_sheep_goat; find the HeyGen videos made 11 Dec with list_projects / lookup_videos). OPEN on the spoon lift (meat sliding off the bone onto rice) in the first 2 s, then the row of 4 plates, then served dishes: a new order and opening, not a repost of 11 Dec.",
-  "clips": []
+  "clips": [
+   {
+    "heygen_video_id": "aeb2122707d4474ab6caaf3d70ddc406",
+    "shows": "spoon lift, meat off the bone onto rice 0-3.5 s (scene 1 from 0 s); top-down curry/keema/chapati plates 4-8 s (pitch clip from 4 s)"
+   },
+   {
+    "heygen_video_id": "f883df894cc44f59adeecdf2a94758df",
+    "shows": "white-tiled counter, woman's hand points along 4 steel plates of raw cuts (scene 2 from 0 s)"
+   }
+  ]
  },
  "end_clip": "https://raw.githubusercontent.com/gjsgopi-dev/pureorganiczone-reels/main/assets/end_goat_female.mp4",
  "voice_id": "080227efd3874821a1328e1b5ff1620f",
- "voiceover": "Which mutton cut for which dish? With bone for pulusu and biryani. Boneless for fry. Keema for a quick weeknight curry.\n\n[pause]\n\nSheep and goat mutton, never frozen, cut fresh every day, at your door in Hyderabad in 60 to 90 minutes.\n\n[pause]\n\nOrder on WhatsApp, 97045 18572, or download the Pure Organic Zone app on the App Store or Google Play for better prices, and subscribe daily, weekly or monthly.",
+ "voiceover": "Which mutton cut for which dish? [pause] With bone for pulusu and biryani. Boneless for fry. Keema for a quick weeknight curry. [pause] Sheep and goat mutton, never frozen, cut fresh every day, at your door in Hyderabad in 60 to 90 minutes. Order on WhatsApp, 97045 18572, or download the Pure Organic Zone app on the App Store or Google Play for better prices, and subscribe daily, weekly or monthly.",
  "caption": "Pulusu, biryani, fry or keema? Pick the right mutton cut: sheep and goat with bone from ₹299 in Hyderabad, never frozen 🐑🔪 మటన్ ముక్క ఇలా ఎంచుకోండి\n\n💬 First weekend of 2027: curry with bone, or boneless fry? 👇\n\n📲 Today's price + order: WhatsApp \"MUTTON\" to 9704518572 https://wa.me/919704518572, a real person replies (faster than a DM)\n\nWhich cut for which dish? Save this before you order 👇\n🐑 Sheep with bone from ₹299: Telangana curry, pulusu, the big family pot\n🔥 Sheep boneless from ₹399: mutton fry, dry roast\n🍚 Goat curry cut with bone from ₹299: biryani, marag\n🥩 Goat boneless from ₹399: pepper fry, quick curry\n🍳 Goat keema ₹399: keema fry, keema matar\n✂️ Small or medium pieces? Tell us on WhatsApp.\n\nAt your door in Hyderabad in 60–90 minutes. Never frozen, cut fresh every day.\n📊 Per 100 g raw lean lamb/sheep: protein 20.3 g, zinc 4.06 mg, vitamin B12 2.62 µg (USDA)\n🛒 Order on WhatsApp, a real person confirms your order: https://wa.me/919704518572 (on Instagram: WhatsApp 9704518572)\n🗓️ Order Saturday for Sunday: paya ₹448 · goat head curry cut ₹450 (next-day delivery)\n🐓 Natu kodi too? Village country chicken ₹689 · Sonali ₹549, never frozen\n📲 Just send \"MUTTON\" on WhatsApp 9704518572.\n📱 Pure Organic Zone app (App Store & Google Play): subscribe weekly for weekend mutton.\n\nSend this to the one in Kukatpally, Gachibowli or Nampally who always asks \"which cut?\" 🍖\n\n#MuttonCuts #SheepMutton #MuttonShopNearMe #Hyderabad #PureOrganicZone",
  "first_comment": "🧊 Tired of mutton that arrives frozen? Ours is never frozen, cut fresh every day, at your door in Hyderabad in 60–90 min. 💰 Sheep or goat with bone from ₹299 · boneless from ₹399 · goat keema ₹399. 📍 Mutton shop near me in Hyderabad? 📲 Order on WhatsApp 9704518572 https://wa.me/919704518572: a real person confirms your order and your piece size. ✅ Order now for tonight's dinner. 🗓️ Order Saturday for Sunday (next-day delivery): paya ₹448 · goat head curry cut ₹450 🎁 Visiting family this weekend, anywhere in India? Healthy Snacks Hamper by Best Offer Deals ₹699, delivered all over India https://pureorganiczone.com/product/healthy-christmas-hamper-HPY2WM?utm_source=instagram&utm_medium=first_comment&utm_campaign=sat_pick_your_cut_new_year 📱 Pure Organic Zone app: subscribe weekly for weekend mutton.",
  "pinterest_text": "Which mutton cut for which curry: pulusu, biryani, fry, keema 🐑🔪\n👉 Sheep or goat with bone from ₹299 · boneless from ₹399 · keema ₹399, Hyderabad in 60–90 min, never frozen, cut fresh every day\n📲 Order on WhatsApp 9704518572: https://wa.me/919704518572\n📱 Pure Organic Zone app\n#MuttonCuts #SheepMutton #Hyderabad #PureOrganicZone",
@@ -41,7 +50,7 @@
   "sheep vs goat mutton",
   "mutton shop near me Hyderabad"
  ],
- "viral_ref": "Daily task: run the viral check (PLAYBOOK 'Viral check before every Reel') for Telugu mutton-cut / bone-in mutton curry Reels; 11 Dec refs: https://www.instagram.com/reel/Def4879Atu6 (spoon lift, meat off the bone, 1.2M views).",
+ "viral_ref": "https://www.instagram.com/reel/DhEnFs7Nqi7 (515.2K views, 7.2x: on-screen question 'which parts for biryani, curry, fry?' then cut-by-dish answers) -> our question hook on screen in frame 1 over the spoon lift, then the cut-by-dish line over the 4-plate row; + https://www.instagram.com/reel/DgPM86Qss7F (5.3M, raw meat on a steel plate, fast steps)",
  "audience": "Hyderabad mutton families (Kukatpally, Gachibowli, Nampally) planning the first weekend meal of 2027; buyers who ask price first",
  "claims_check": "Allowed: 'never frozen', 'cut fresh every day' (owner, 4 Nov), '60–90 min' (Accounts); USDA sheep row only. No 'own goat farms' line for sheep, no health claims, no discounts, no competitor names, no event names.",
  "shop_closed_fallback": "If https://pureorganiczone.com/product/sheep-meat-with-bonewithout-bone-1kg-FF74Q5 returns 200 with 'Add to cart' and product2 closed=false on 2 Jan, add product links (with utm_campaign=sat_pick_your_cut_new_year) under each cut and pin the sheep page; else keep this WhatsApp version and pinLink https://pureorganiczone.com/ .",
@@ -56,5 +65,13 @@
   "mutton biryani cut",
   "sheep vs goat mutton",
   "mutton shop near me Hyderabad"
- ]
+ ],
+ "pitch_clip": {
+  "heygen_video_id": "aeb2122707d4474ab6caaf3d70ddc406",
+  "start": 4.0,
+  "until_word": "Hyderabad",
+  "en": "Never frozen, cut fresh every day",
+  "te": "ఫ్రోజెన్ కాదు, రోజూ తాజాగా"
+ },
+ "built": "2 Jan 08:50 daily run: 0 HeyGen video credits (11 Dec raw clips reused, new order: spoon lift first), HeyGen Rahul speech 28.3 s, 29.1 s Reel"
 }
