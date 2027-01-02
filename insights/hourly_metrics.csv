@@ -490,3 +490,4 @@ checked_at_ist,post_id,network,hours_since_post,reach,views,comments,saves,share
 2027-01-02 08:10,495450048,instagram,~37,48,52,1,0,0,Thu 31 bellam paramannam IG 21 -> 48; FB 94 -> 105
 2027-01-02 08:10,493391382,instagram,~61,156,172,1,1,0,Wed 30 tomato pachadi IG 151 -> 156; FB 86 -> 88
 2027-01-02 08:10,-,all,,,,,,,"YouTube rows unchanged to 29 Dec (ragi java 1,068, charu 62, kura 57); LinkedIn/Pinterest 0 rows; IGEV 31 Dec 43,210 (+0 / -13); nothing scheduled in Metricool 2-4 Jan yet (8:41 task schedules Sat 2 pick-your-cut 19:00)"
+2027-01-02 11:10,-,all,,,,,,,"11 AM: all IG/FB rows identical to 08:10 (kura 181 / FB 131, paramannam 48 / 105, pachadi 156 / 88); YouTube/LinkedIn/Pinterest 0 rows; IGEV no day after 31 Dec (43,210); Sat 2 pick-your-cut 498808160 PENDING 19:00 on IG/FB/LinkedIn/YouTube"
